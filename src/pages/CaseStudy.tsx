@@ -56,7 +56,22 @@ function CaseStudyPage({ cs }: { cs: (typeof caseStudies)[number] }) {
           </Reveal>
         ))}
 
-        <div className="mt-20 rounded-3xl border border-signal/30 bg-signal/[0.06] p-8 sm:p-12">
+        {/* Links to the other case studies (helps visitors and Google find every page) */}
+        <nav aria-label="More case studies" className="mt-20">
+          <h2 className="font-mono text-xs tracking-widest text-muted uppercase">More work</h2>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {caseStudies.filter((c) => c.slug !== cs.slug).map((c) => (
+              <li key={c.slug}>
+                <Link to={`/work/${c.slug}`} className="block h-full rounded-2xl border border-line p-5 transition-colors hover:border-signal/50">
+                  <span className="font-mono text-[11px] tracking-widest text-signal uppercase">{c.industry}</span>
+                  <span className="mt-2 block font-display text-lg font-semibold text-balance">{c.title}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <div className="mt-12 rounded-3xl border border-signal/30 bg-signal/[0.06] p-8 sm:p-12">
           <h2 className="font-display text-2xl font-semibold sm:text-3xl">{cs.cta}</h2>
           <CtaLink href={whatsappUrl} event="whatsapp_click" location="case_study" className="mt-6"><WaIcon /> WhatsApp me</CtaLink>
         </div>
