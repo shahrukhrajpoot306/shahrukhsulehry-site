@@ -6,5 +6,7 @@
     "directory": "./dist",
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
-  }
+  },
+  // Lets Cloudflare build a private preview link for each branch (needed by "wrangler preview")
+  "previews": {}
 }
