@@ -10,7 +10,16 @@ const html = readFileSync('dist/index.html', 'utf8')
 const { render } = await import('../dist-ssr/entry-server.js')
 const drawn = (path) => render(path).replace(/^(<link [^>]*>)+/, '')
 
-const page = (title, desc, path, body = drawn(path)) =>
+// Extra Google data for one page (breadcrumbs, article details), added to the page's <head>
+const ld = (data) => `<script type="application/ld+json">${JSON.stringify(data)}</script>`
+const BASE = 'https://shahrukhsulehry.com'
+const crumbs = (...items) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [['Home', '/'], ...items].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: BASE + path })),
+})
+
+const page = (title, desc, path, { body = drawn(path), head = '' } = {}) =>
   html
     .replace('<div id="root"></div>', () => `<div id="root">${body}</div>`)
     .replace(/<title>.*?<\/title>/, `<title>${title}</title>`)
@@ -19,27 +28,45 @@ const page = (title, desc, path, body = drawn(path)) =>
     .replaceAll(/(property="og:title" content=")[^"]*/g, `$1${title}`)
     .replaceAll(/(property="og:url" content=")[^"]*/g, `$1https://shahrukhsulehry.com${path}`)
     .replace(/(rel="canonical" href=")[^"]*/, `$1https://shahrukhsulehry.com${path}`)
+    .replace('</head>', () => `${head}</head>`)
 
 // Home page: always take title + description from site.ts, so link previews never go stale
 const { site, caseStudies } = await import('../src/content/site.ts')
 writeFileSync('dist/index.html', page(site.seo.title, site.seo.description, '/'))
 
+// Pages are saved as "name.html" (not "name/index.html"), so Cloudflare serves /real-estate
+// directly instead of redirecting to /real-estate/ (Google prefers one address per page).
 // One static HTML file per case study (list comes from src/content/site.ts)
+mkdirSync('dist/work', { recursive: true })
 for (const c of caseStudies) {
-  const slug = `work/${c.slug}`
-  mkdirSync(`dist/${slug}`, { recursive: true })
-  writeFileSync(`dist/${slug}/index.html`, page(c.seoTitle, c.seoDescription, `/${slug}`))
+  const path = `/work/${c.slug}`
+  const head =
+    ld(crumbs([c.title.replace(/\u2060/g, ''), path])) +
+    ld({
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: c.seoTitle.replace(/ \| .*$/, ''),
+      description: c.seoDescription,
+      url: BASE + path,
+      image: `${BASE}/og-image.png`,
+      author: { '@id': `${BASE}/#person` },
+      publisher: { '@id': `${BASE}/#person` },
+    })
+  writeFileSync(`dist${path}.html`, page(c.seoTitle, c.seoDescription, path, { head }))
 }
 // Real estate page
-mkdirSync('dist/real-estate', { recursive: true })
-writeFileSync('dist/real-estate/index.html', page(site.realEstate.seoTitle, site.realEstate.seoDescription, '/real-estate'))
+writeFileSync(
+  'dist/real-estate.html',
+  page(site.realEstate.seoTitle, site.realEstate.seoDescription, '/real-estate', { head: ld(crumbs(['Real estate', '/real-estate'])) }),
+)
 
 // sitemap.xml: home + real estate page + every case study
 const urls = ['/', '/real-estate', ...caseStudies.map((c) => `/work/${c.slug}`)]
+const today = new Date().toISOString().slice(0, 10)
 writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>https://shahrukhsulehry.com${u}</loc></url>`).join('\n')}
+${urls.map((u) => `  <url><loc>https://shahrukhsulehry.com${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}
 </urlset>
 `)
-writeFileSync('dist/404.html', page('Page not found | ShahRukh Sulehry', 'This page does not exist.', '/404'))
+writeFileSync('dist/404.html', page('Page not found | ShahRukh Sulehry', 'This page does not exist.', '/404', { head: '<meta name="robots" content="noindex" />' }))
 console.log(`postbuild: ${caseStudies.length} case-study page(s) + 404 written`)
