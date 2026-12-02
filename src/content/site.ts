@@ -67,10 +67,10 @@ export const site = {
 
   // ---------- 1. Hero ----------
   hero: {
-    eyebrow: 'Performance Marketing · Dubai · working with teams in the UAE and abroad',
-    availability: 'Real estate · E-commerce · Lead generation · Tracking',
-    headline: 'Ads that bring qualified leads and sales.',
-    sub: "I'm ShahRukh, a performance marketer in Dubai with 5+ years of running ads on Google, Meta, LinkedIn and TikTok, on budgets up to AED 100K a month. I set up the tracking that proves which ads brought each lead and sale.",
+    eyebrow: 'Senior Performance Marketing Specialist · Dubai',
+    availability: 'Open to freelance projects and full-time roles, in Dubai or remote.',
+    headline: 'Ads that bring serious leads and sales you can track.',
+    sub: "I'm ShahRukh, a performance marketer in Dubai. Since 2019 I've run Google, Meta, LinkedIn and TikTok ads for real estate, e‑commerce and service businesses, on budgets up to AED 100K a month. I build the tracking myself, so you can see which ad brought each lead and sale.",
     ctaWhatsapp: 'WhatsApp me',
     ctaBook: 'Book a 15-min call',
     ctaCv: 'View my CV',
