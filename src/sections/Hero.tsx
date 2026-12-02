@@ -168,6 +168,14 @@ export default function Hero() {
             </li>
           ))}
         </ul>
+        <ul className="mt-4 flex flex-wrap gap-x-3 gap-y-1 font-mono text-xs tracking-wide text-muted">
+          {site.proofScope.map((it, i) => (
+            <li key={it} className="flex items-center gap-3">
+              {i > 0 && <span aria-hidden="true" className="text-signal">·</span>}
+              {it}
+            </li>
+          ))}
+        </ul>
       </Container>
     </section>
   )

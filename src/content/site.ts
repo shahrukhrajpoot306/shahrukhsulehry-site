@@ -69,7 +69,7 @@ export const site = {
   hero: {
     eyebrow: 'Senior Performance Marketing Specialist · Dubai',
     availability: 'Open to freelance projects and full-time roles, in Dubai or remote.',
-    headline: 'Ads that bring serious leads and sales you can track.',
+    headline: 'Performance marketing for Dubai businesses that need real leads.',
     sub: "I'm ShahRukh, a performance marketer in Dubai. Since 2019 I've run Google, Meta, LinkedIn and TikTok ads for real estate, e‑commerce and service businesses, on budgets up to AED 100K a month. I build the tracking myself, so you can see which ad brought each lead and sale.",
     ctaWhatsapp: 'WhatsApp me',
     ctaBook: 'Book a 15-min call',
@@ -82,10 +82,12 @@ export const site = {
   // ---------- 2. Proof strip under the hero: one result per kind of proof ----------
   // slug = the case study it links to (must match a slug in caseStudies below)
   proof: [
-    { figure: '25\u2060–\u206035%', label: 'serious leads, up from under 1%', tag: 'Lead quality · Real estate', slug: 'mgi-prime-lead-quality' },
-    { figure: '2.3 → 6.1', label: 'return on ad spend in under 3 months', tag: 'Revenue · E-commerce', slug: 'bevita-ecommerce-roas' },
-    { figure: '19% cheaper', label: 'leads, with 40% more quality leads', tag: 'Efficiency · Home services', slug: 'home-maintenance-google-ads' },
+    { figure: '25\u2060–\u206035%', label: 'serious leads, up from under 1%, in 2 months', tag: 'Real estate', slug: 'mgi-prime-lead-quality' },
+    { figure: '2.3 → 6.1', label: 'return on ad spend in under 3 months', tag: 'E\u2011commerce', slug: 'bevita-ecommerce-roas' },
+    { figure: '19% lower', label: 'cost per lead, with 40% more quality leads in about a month', tag: 'Home services', slug: 'home-maintenance-google-ads' },
   ],
+  // One line under the three results: the scale of the work
+  proofScope: ['AED 70–100K a month managed', 'Reported to Chairman and VP', 'Google, Meta, LinkedIn, TikTok, DV360'],
 
   // ---------- 2b. Big statement (words light up as you scroll) ----------
   statement: {
