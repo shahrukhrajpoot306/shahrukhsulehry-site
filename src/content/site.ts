@@ -55,7 +55,7 @@ export const site = {
     description:
       'Performance marketing for Dubai businesses that need real leads. Google, Meta, LinkedIn and TikTok ads, with tracking that shows which leads become sales.',
     ogTitle: 'Performance marketing for Dubai businesses that need real leads',
-    ogDescription: 'Ads tracked from first click to sale. Real estate, e-commerce and service businesses. Budgets up to AED 100K a month.',
+    ogDescription: 'Ads tracked from first click to sale. Real estate, e-commerce and service businesses. Budgets up to AED 150K a month.',
   },
 
   // ---------- Top navigation ----------
@@ -72,7 +72,7 @@ export const site = {
     eyebrow: 'Senior Performance Marketing Specialist · Dubai',
     availability: 'Open to freelance projects and full-time roles, in Dubai or remote.',
     headline: 'Performance marketing for Dubai businesses that need real leads.',
-    sub: "I'm ShahRukh, a performance marketer in Dubai. Since 2019 I've run Google, Meta, LinkedIn and TikTok ads for real estate, e‑commerce and service businesses, on budgets up to AED 100K a month. I build the tracking myself, so you can see which ad brought each lead and sale.",
+    sub: "I'm ShahRukh, a performance marketer in Dubai. Since 2019 I've run Google, Meta, LinkedIn and TikTok ads for real estate, e‑commerce and service businesses, on budgets up to AED 150K a month. I build the tracking myself, so you can see which ad brought each lead and sale.",
     ctaWhatsapp: 'WhatsApp me',
     ctaBook: 'Book a 15-min call',
     ctaCv: 'View my CV (PDF)',
@@ -89,7 +89,7 @@ export const site = {
     { figure: '19% lower', label: 'cost per lead, with 40% more qualified leads, within about a month', tag: 'Home services', slug: 'home-maintenance-google-ads' },
   ],
   // One line under the three results: the scale of the work
-  proofScope: ['AED 70–100K a month managed', 'Reported to Chairman and VP', 'Google, Meta, LinkedIn, TikTok, DV360'],
+  proofScope: ['Up to AED 150K a month managed', 'Reported to Chairman and VP', 'Google, Meta, LinkedIn, TikTok, DV360'],
 
   // ---------- 2b. Big statement (words light up as you scroll) ----------
   statement: {
@@ -247,7 +247,7 @@ export const site = {
     label: '05 / Experience',
     heading: 'Experience',
     roles: [
-      { company: 'A Bunch of Creatives FZE', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'Jun 2026 – Present', highlight: 'I run paid campaigns for several business units and clients: real estate, a creative studio, a global event and a consumer brand. I set up tracking on every account. [NUMBER NEEDED: one result, budget range or account count]' },
+      { company: 'A Bunch of Creatives FZE', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'Jun 2026 – Present', highlight: 'I run paid campaigns for several business units and clients: real estate, a creative studio, a global event and a consumer brand. I manage AED 100–150K a month in ad spend across these accounts, with tracking set up on every one.' },
       { company: 'MGI Prime Real Estate', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'May 2025 – Mar 2026', highlight: 'Took qualified leads from under 1% to a steady 25–35%. Managed AED 70–100K a month across Google, Meta, DV360 and LinkedIn. Built Looker Studio dashboards for the Chairman and VP.' },
       { company: 'Qemat Al Ebdaa Real Estate', place: 'Dubai', title: 'Digital Marketing Manager', dates: 'Mar 2023 – May 2025', highlight: 'Built the digital marketing function from zero. Reached Top 5 broker status with Vincitore. Held a 20–30% qualified lead rate and grew website traffic 38% in 4 months.' },
       { company: 'Fighter Group of Companies', place: 'Sialkot', title: 'Digital Marketing Manager, B2B', dates: 'Feb 2022 – Mar 2023', highlight: 'Found wholesale buyers in the UK, Canada and Europe for an export manufacturer, through Google Ads, LinkedIn and email.' },
@@ -291,7 +291,7 @@ export const site = {
       { q: 'Are you open to a full-time role?', a: 'Yes, in Dubai or remote. My CV is one click away, and email is best for anything formal.' },
       { q: 'Do you work with smaller businesses?', a: "Yes, if the budget fits the goal. I'll tell you honestly what makes sense before you spend anything." },
       { q: 'What does it cost?', a: 'It depends on how many platforms you need and how big your ad budget is. After a 15-minute call, you get a clear price before anything starts.' },
-      { q: 'How much should I spend on ads?', a: "It depends on your business and your area. I've managed budgets from small local campaigns up to AED 100K a month. I'll tell you honestly if your budget is too small for the goal." },
+      { q: 'How much should I spend on ads?', a: "It depends on your business and your area. I've managed budgets from small local campaigns up to AED 150K a month. I'll tell you honestly if your budget is too small for the goal." },
       { q: 'Who owns the ad accounts?', a: 'You do. Everything is set up in your name, and you can remove my access at any time.' },
       { q: 'How soon will I see results?', a: 'Setup takes the first 1–2 weeks. Most accounts need 4–6 weeks of real data before results are steady.' },
       { q: 'What counts as a qualified lead?', a: 'A lead your sales team accepts as a real buyer. We agree the exact rule at the start, for example budget, timeline and a working phone number, and I report against it every month.' },
@@ -449,7 +449,7 @@ export const caseStudies: CaseStudy[] = [
       { metric: 'Time to result', before: '', after: '2 months' },
     ],
     measured: [
-      "Qualified lead: [DEFINITION NEEDED: the rule MGI's sales team used, for example budget confirmed, timeline under 6 months, reachable by phone].",
+      'Qualified lead: a lead with a confirmed budget and a clear buying timeline, checked by the sales team. Some went on to book a meeting.',
       'Rate = qualified leads ÷ all leads in the CRM for the same period.',
     ],
     learned: 'The fix was not more budget. It was changing what the ads were asked to find, and giving them a signal that separates a serious buyer from a form fill. I start every account by checking those two things.',
@@ -537,14 +537,14 @@ export const caseStudies: CaseStudy[] = [
     platforms: 'Google Ads · GA4 · Google Tag Manager',
     year: '2023–2024',
     highlight: '19% lower cost per lead and 40% more qualified leads, within about a month',
-    seoTitle: 'Home Services Google Ads Case Study | ShahRukh Sulehry',
+    seoTitle: 'Dubai Home Services Google Ads Case Study | ShahRukh Sulehry',
     seoDescription: 'How fixing keywords, tracking and the website gave a home maintenance company 19% lower cost per lead and 40% more qualified leads within about a month.',
     ogTitle: '19% lower cost per lead and 40% more qualified leads in about a month',
     ogDescription: "No GA4, broken tracking and broad match keywords. Here's what I fixed first.",
     eyebrow: 'Case study · Home services',
     snapshot: [
       { label: 'Client', value: 'A home maintenance company (name kept private)' },
-      { label: 'Market', value: '[DETAIL NEEDED: city and country]' },
+      { label: 'Market', value: 'Dubai' },
       { label: 'Platforms', value: 'Google Ads, GA4, Google Tag Manager' },
       { label: 'Budget', value: '[NUMBER NEEDED: currency, a month]' },
       { label: 'My role', value: 'Freelance, Google Ads and tracking' },
