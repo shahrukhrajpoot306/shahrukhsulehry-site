@@ -19,20 +19,26 @@ const crumbs = (...items) => ({
   itemListElement: [['Home', '/'], ...items].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: BASE + path })),
 })
 
-const page = (title, desc, path, { body = drawn(path), head = '' } = {}) =>
+const page = (title, desc, path, { body = drawn(path), head = '', ogTitle = title, ogDesc = desc } = {}) =>
   html
     .replace('<div id="root"></div>', () => `<div id="root">${body}</div>`)
     .replace(/<title>.*?<\/title>/, `<title>${title}</title>`)
     .replaceAll(/(name="description" content=")[^"]*/g, `$1${desc}`)
-    .replaceAll(/(property="og:description" content=")[^"]*/g, `$1${desc}`)
-    .replaceAll(/(property="og:title" content=")[^"]*/g, `$1${title}`)
+    .replaceAll(/(property="og:description" content=")[^"]*/g, `$1${ogDesc}`)
+    .replaceAll(/(property="og:title" content=")[^"]*/g, `$1${ogTitle}`)
     .replaceAll(/(property="og:url" content=")[^"]*/g, `$1https://shahrukhsulehry.com${path}`)
     .replace(/(rel="canonical" href=")[^"]*/, `$1https://shahrukhsulehry.com${path}`)
     .replace('</head>', () => `${head}</head>`)
 
 // Home page: always take title + description from site.ts, so link previews never go stale
 const { site, caseStudies } = await import('../src/content/site.ts')
-writeFileSync('dist/index.html', page(site.seo.title, site.seo.description, '/'))
+// FAQ data for Google: the same questions and answers as the FAQ section, word for word
+const faq = ld({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: site.faq.items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+})
+writeFileSync('dist/index.html', page(site.seo.title, site.seo.description, '/', { head: faq, ogTitle: site.seo.ogTitle, ogDesc: site.seo.ogDescription }))
 
 // Pages are saved as "name.html" (not "name/index.html"), so Cloudflare serves /real-estate
 // directly instead of redirecting to /real-estate/ (Google prefers one address per page).
@@ -45,19 +51,23 @@ for (const c of caseStudies) {
     ld({
       '@context': 'https://schema.org',
       '@type': 'Article',
-      headline: c.seoTitle.replace(/ \| .*$/, ''),
+      headline: c.title.replace(/\u2060/g, ''),
       description: c.seoDescription,
       url: BASE + path,
       image: `${BASE}/og-image.png`,
       author: { '@id': `${BASE}/#person` },
       publisher: { '@id': `${BASE}/#person` },
     })
-  writeFileSync(`dist${path}.html`, page(c.seoTitle, c.seoDescription, path, { head }))
+  writeFileSync(`dist${path}.html`, page(c.seoTitle, c.seoDescription, path, { head, ogTitle: c.ogTitle, ogDesc: c.ogDescription }))
 }
 // Real estate page
 writeFileSync(
   'dist/real-estate.html',
-  page(site.realEstate.seoTitle, site.realEstate.seoDescription, '/real-estate', { head: ld(crumbs(['Real estate', '/real-estate'])) }),
+  page(site.realEstate.seoTitle, site.realEstate.seoDescription, '/real-estate', {
+    head: ld(crumbs(['Real estate', '/real-estate'])),
+    ogTitle: site.realEstate.ogTitle,
+    ogDesc: site.realEstate.ogDescription,
+  }),
 )
 
 // sitemap.xml: home + real estate page + every case study

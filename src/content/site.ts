@@ -10,8 +10,8 @@
  *   - Keep the commas at the end of lines.
  *   - If a line has an apostrophe inside, use "double quotes" around it,
  *     e.g. "I'm ShahRukh".
- *   - Anything starting with [NEEDS: ...] or [ADD ...] is a placeholder (hidden on the site) still waiting
- *     for real information. Never replace it with a made-up number.
+ *   - Anything like [NUMBER NEEDED: ...] or [DETAIL NEEDED: ...] is a placeholder (hidden on the site)
+ *     still waiting for real information. Never replace it with a made-up number.
  *   - Write for a business owner or an HR manager, not for a marketer.
  *     Plain words, no jargon.
  * ============================================================
@@ -49,11 +49,13 @@ export const site = {
     gtmId: 'GTM-KBZ8QNFP',
   },
 
-  // ---------- SEO (what Google and LinkedIn previews show) ----------
+  // ---------- SEO (what Google and LinkedIn/WhatsApp previews show) ----------
   seo: {
-    title: 'ShahRukh Sulehry | Performance Marketing Specialist, Dubai',
+    title: 'Performance Marketing Specialist in Dubai | ShahRukh Sulehry',
     description:
-      'Dubai performance marketer for real estate, e-commerce and lead generation. Google, Meta, LinkedIn and TikTok ads, with tracking that proves which leads and sales are real.',
+      'Performance marketing for Dubai businesses that need real leads. Google, Meta, LinkedIn and TikTok ads, with tracking that shows which leads become sales.',
+    ogTitle: 'Performance marketing for Dubai businesses that need real leads',
+    ogDescription: 'Ads tracked from first click to sale. Real estate, e-commerce and service businesses. Budgets up to AED 100K a month.',
   },
 
   // ---------- Top navigation ----------
@@ -73,18 +75,18 @@ export const site = {
     sub: "I'm ShahRukh, a performance marketer in Dubai. Since 2019 I've run Google, Meta, LinkedIn and TikTok ads for real estate, e‑commerce and service businesses, on budgets up to AED 100K a month. I build the tracking myself, so you can see which ad brought each lead and sale.",
     ctaWhatsapp: 'WhatsApp me',
     ctaBook: 'Book a 15-min call',
-    ctaCv: 'View my CV',
+    ctaCv: 'View my CV (PDF)',
     photo: '/images/shahrukh.webp',
     photoAlt: 'ShahRukh Sulehry, performance marketing specialist in Dubai',
-    photoChip: 'Every lead tracked, every dirham counted',
+    photoChip: 'Every lead tracked, every dirham counted.',
   },
 
   // ---------- 2. Proof strip under the hero: one result per kind of proof ----------
   // slug = the case study it links to (must match a slug in caseStudies below)
   proof: [
-    { figure: '25\u2060–\u206035%', label: 'serious leads, up from under 1%, in 2 months', tag: 'Real estate', slug: 'mgi-prime-lead-quality' },
-    { figure: '2.3 → 6.1', label: 'return on ad spend in under 3 months', tag: 'E\u2011commerce', slug: 'bevita-ecommerce-roas' },
-    { figure: '19% lower', label: 'cost per lead, with 40% more quality leads in about a month', tag: 'Home services', slug: 'home-maintenance-google-ads' },
+    { figure: 'Under 1% → 25⁠–⁠35%', label: 'qualified leads at a Dubai brokerage, in 2\u00a0months', tag: 'Real estate', slug: 'mgi-prime-lead-quality' },
+    { figure: '2.3 → 6.1', label: 'return on ad spend in under 3 months', tag: 'E‑commerce', slug: 'bevita-ecommerce-roas' },
+    { figure: '19% lower', label: 'cost per lead, with 40% more qualified leads, within about a month', tag: 'Home services', slug: 'home-maintenance-google-ads' },
   ],
   // One line under the three results: the scale of the work
   proofScope: ['AED 70–100K a month managed', 'Reported to Chairman and VP', 'Google, Meta, LinkedIn, TikTok, DV360'],
@@ -99,38 +101,26 @@ export const site = {
     label: '01 / The problem',
     heading: 'Sound familiar?',
     items: [
-      { title: 'Lots of leads, no buyers.', body: 'Your ads bring in names and numbers, but nobody picks up or nobody is serious.' },
-      { title: "You can't tell what's working.", body: 'Every platform shows a different number, so you never know which ad actually brought the customer.' },
-      { title: 'More budget, same results.', body: "You keep spending more each month, but the phone doesn't ring more." },
+      { title: 'Lots of leads, no buyers.', body: 'Your ads bring in names and numbers. Nobody picks up, or nobody is serious.' },
+      { title: "You can't tell what's working.", body: 'Every platform shows a different number. You never know which ad brought the customer.' },
+      { title: 'More budget, same results.', body: "You spend more each month. The phone doesn't ring more." },
     ],
     closing: "Most of the time it's not your market. It's how the ads are set up. That's the first thing I fix.",
-  },
-
-  // ---------- What I do: pills shown in the hero under the introduction ----------
-  expertise: {
-    // Clickable pills. icon = one of: trend, monitor, sparkles, video, palette, search, target
-    areas: [
-      { label: 'Performance Marketing', icon: 'trend', body: 'Google, Meta, LinkedIn and TikTok ads that bring serious leads and sales, measured from click to customer.', points: ['Lead generation and sales campaigns', 'Budgets from local tests to AED 100K+ a month', 'Weekly optimisation and testing'] },
-      { label: 'Websites', icon: 'monitor', body: 'Landing pages and websites built to turn visitors into calls, WhatsApp messages and enquiries.', points: ['WordPress and Shopify', 'Fast, clear landing pages for each campaign', 'Forms and tracking set up properly'] },
-      { label: 'CRM & AI', icon: 'sparkles', body: 'Every new lead goes into your CRM and gets an automatic WhatsApp or email reply, so nobody waits.', points: ['Zapier connections between ads, forms and CRM', 'WhatsApp and email nurturing', 'AI tools to qualify and sort leads faster'] },
-      { label: 'SEO', icon: 'search', body: 'Get found on Google without paying for every click.', points: ['Keyword research and on-page fixes', 'Technical checks and site speed', 'Grew website traffic 38% in 4 months at Qemat'] },
-      { label: 'Strategy', icon: 'target', body: 'A plan before any spend: who to target, where to advertise, how to split the budget and what to measure.', points: ['Market and competitor review', 'Budget and channel plan', 'Reports that owners and directors read'] },
-    ],
   },
 
   // ---------- 4. Services: three ways to work together ----------
   services: {
     label: '02 / Services',
     heading: 'Three ways to work with me',
-    intro: 'Start with an audit, get a full setup, or hand me the monthly running. Prices depend on your platforms and budget, and you get a clear quote before anything starts.',
+    intro: 'Start with an audit, get a full setup, or hand me the monthly running. The price depends on your platforms and budget. You get a clear quote before anything starts.',
     packages: [
       {
-        title: 'Ads & tracking audit',
+        title: 'Ads and tracking audit',
         for: "You're spending on ads but can't tell what's working.",
         includes: [
           'A review of your ad accounts, website and tracking',
           'Where money is being wasted, in plain words',
-          'A step-by-step plan to fix it, in order of impact',
+          'A step-by-step plan to fix it, most important first',
         ],
         starts: 'A 15-minute call, then view-only access to your accounts.',
         ask: "Hi ShahRukh, I'd like an audit of my ads and tracking.",
@@ -152,8 +142,8 @@ export const site = {
         for: 'You want someone to run and improve your ads every week.',
         includes: [
           'Weekly changes to budgets, keywords and audiences',
-          'New ads tested against the old ones',
-          'A simple monthly report: leads, serious leads, cost of each',
+          'New ads tested against the current ones',
+          'A simple monthly report: leads, qualified leads and the cost of each',
           'Direct WhatsApp access to me',
         ],
         starts: 'Once tracking is in place, so every dirham is measured.',
@@ -168,13 +158,13 @@ export const site = {
   toolkit: {
     label: '03 / How I work',
     heading: 'How I work',
-    intro: 'The same five steps on every account. A software engineering degree means I build the tracking myself, not just the ads.',
+    intro: 'The same five steps on every account. I studied software engineering, so I build the tracking myself as well as the ads.',
     items: [
       { title: 'Audit', body: 'I check your ad accounts, website and tracking first, to see where money is being lost.', tech: 'Ad account, GA4 and website review' },
-      { title: 'Tracking', body: 'Every call, form, WhatsApp message and sale is measured, and it still works when iPhones block tracking.', tech: 'Meta Conversions API · Google Tag Manager · GA4' },
-      { title: 'Structure', body: 'Campaigns organised around people ready to buy, with the right searches and audiences, so budget is not wasted.', tech: 'Google Search · Performance Max · DV360 · Meta · LinkedIn · TikTok' },
-      { title: 'Creative', body: 'Clear ads and landing pages, tested against each other, plus fast WhatsApp replies so new leads hear back in minutes.', tech: 'Ad and landing page testing · WhatsApp and email automation · Zapier' },
-      { title: 'Reporting', body: 'Live dashboards showing what each lead cost and how many were serious, built for owners and directors.', tech: 'Looker Studio · reported to Chairman and VP level' },
+      { title: 'Tracking', body: 'Every call, form, WhatsApp message and sale is measured. It still works when iPhones block tracking.', tech: 'Meta Conversions API · Google Tag Manager · GA4' },
+      { title: 'Structure', body: "Campaigns are organised around people ready to buy, with the right searches and audiences, so budget isn't wasted.", tech: 'Google Search · Performance Max · DV360 · Meta · LinkedIn · TikTok' },
+      { title: 'Creative and follow-up', body: 'Clear ads and landing pages, tested against each other. Automatic WhatsApp replies, so new leads hear back in minutes.', tech: 'Ad and landing page tests · WhatsApp and email automation · Zapier' },
+      { title: 'Reporting', body: 'Live dashboards that show what each lead cost and how many were qualified. Built for owners and directors.', tech: 'Looker Studio · reported to Chairman and VP level' },
     ],
     first30: {
       heading: 'My first 30 days on your account',
@@ -182,7 +172,7 @@ export const site = {
         { when: 'Week 1', what: 'Access and audit. I review your accounts, website and tracking, and share what I found.' },
         { when: 'Week 2', what: 'Tracking fixed. Every lead and sale is measured before any budget goes up.' },
         { when: 'Weeks 3–4', what: 'Campaigns rebuilt around serious buyers, with the first ad tests live.' },
-        { when: 'Day 30', what: 'Your first report: what each lead cost, how many were serious, and the plan for month two.' },
+        { when: 'Day 30', what: 'Your first report. What each lead cost, how many were qualified, and the plan for month two.' },
       ],
     },
   },
@@ -193,7 +183,7 @@ export const site = {
   work: {
     label: '04 / Work',
     heading: 'Selected work',
-    intro: 'Real projects, explained step by step. Agency client names are kept private.',
+    intro: 'Real projects, step by step. Agency client names are kept private.',
     cta: 'Read the case study',
     // Filter tabs. Each case study's `sector` must match one of these (tabs with no case study are hidden).
     filters: ['All', 'Real estate', 'E-commerce', 'Services', 'Events'],
@@ -206,11 +196,11 @@ export const site = {
     intro: 'Businesses that need leads or sales they can measure. Each card links to real work in that sector.',
     // link = a case study slug, or a page path like '/real-estate'. Leave '' for no link.
     items: [
-      { title: 'Real estate', body: 'Brokers and developers. At MGI Prime I took serious leads from under 1% to 25–35%. Top 5 broker status with Vincitore at Qemat Al Ebdaa.', link: '/real-estate' },
+      { title: 'Real estate', body: 'Brokers and developers. At MGI Prime I took qualified leads from under 1% to 25–35%. At Qemat Al Ebdaa I helped reach Top 5 broker status with Vincitore.', link: '/real-estate' },
       { title: 'Online stores', body: 'E-commerce brands that want more sales. BeVita.Pk went from 2.3 to 6.1 return on ad spend.', link: 'bevita-ecommerce-roas' },
-      { title: 'Service businesses', body: 'Renovation, maintenance and other local service companies. Leads 19% cheaper for a home maintenance company.', link: 'home-maintenance-google-ads' },
-      { title: 'Events & launches', body: 'Conferences and launches that need sign-ups across several platforms, including a major international summit.', link: 'global-summit-campaign' },
-      { title: 'B2B & export', body: 'Manufacturers and suppliers looking for wholesale buyers in the UK, Canada and Europe.', link: '' },
+      { title: 'Service businesses', body: 'Renovation, maintenance and other local services. 19% lower cost per lead for a home maintenance company.', link: 'home-maintenance-google-ads' },
+      { title: 'Events and launches', body: 'Conferences and launches that need sign-ups across several platforms, including a major international summit.', link: 'global-summit-campaign' },
+      { title: 'B2B and export', body: 'Manufacturers and suppliers looking for wholesale buyers in the UK, Canada and Europe.', link: '' },
     ],
     otherCard: { title: 'Something else?', body: "Tell me what you sell and I'll say honestly whether I can help.", cta: 'Ask me on WhatsApp' },
     linkCta: 'See the work',
@@ -221,11 +211,11 @@ export const site = {
     label: '08 / How we start',
     heading: 'Three simple steps',
     items: [
-      { title: 'Message me on WhatsApp.', body: "Tell me what you sell and what's not working. It takes a minute." },
+      { title: 'Message me on WhatsApp.', body: "Tell me what you sell and what isn't working. It takes a minute." },
       { title: 'A 15-minute call.', body: 'I ask about your business, your current ads and your goals.' },
       { title: 'A clear plan before you pay.', body: "You see where I'd advertise, how I'd split the budget and what I'd fix first." },
     ],
-    cta: 'Start on WhatsApp',
+    cta: 'WhatsApp me',
   },
 
   // ---------- 8. My promise ----------
@@ -234,20 +224,20 @@ export const site = {
     heading: 'My promise to you',
     items: [
       { title: 'Your accounts stay yours.', body: 'Every ad account and report is in your name. Always.' },
-      { title: 'Measure first, then spend.', body: "I don't increase a budget until we can see what it brings back." },
-      { title: 'Honest numbers.', body: 'Enquiries, serious enquiries and cost per enquiry. No fancy numbers that mean nothing.' },
+      { title: 'Measure first, then spend.', body: "I don't raise a budget until we can see what it brings back." },
+      { title: 'Honest numbers.', body: 'Leads, qualified leads and the cost of each. Nothing that looks good but means nothing.' },
     ],
   },
 
   // ---------- 9. Tools ----------
   tools: {
-    label: '10 / Tools I use',
+    label: '10 / Tools',
     heading: 'Tools I use',
-    intro: 'The platforms I run ads on, the tracking that measures every lead, and the follow-up that turns clicks into customers.',
+    intro: 'Where the ads run, how every lead is measured, and how follow-up turns clicks into customers.',
     groups: [
-      { title: 'Advertising', body: 'Where the ads run.', items: ['Google Ads', 'Performance Max', 'Meta (Facebook & Instagram)', 'LinkedIn Ads', 'TikTok Ads', 'DV360'] },
-      { title: 'Tracking & reports', body: 'How every lead and sale is measured.', items: ['Google Analytics 4', 'Google Tag Manager', 'Meta Conversions API', 'Looker Studio'] },
-      { title: 'Lead nurturing & CRM', body: 'Automatic WhatsApp and email messages keep new leads warm. Zapier connects the ads, forms and CRM, so every lead lands in the CRM and gets a reply in minutes, with no copy-pasting.', items: ['WhatsApp automation', 'Email automation', 'Zapier (CRM automation)'] },
+      { title: 'Advertising', body: 'Where the ads run.', items: ['Google Ads', 'Performance Max', 'Meta (Facebook and Instagram)', 'LinkedIn Ads', 'TikTok Ads', 'DV360'] },
+      { title: 'Tracking and reports', body: 'How every lead and sale is measured.', items: ['Google Analytics 4', 'Google Tag Manager', 'Meta Conversions API', 'Looker Studio'] },
+      { title: 'Follow-up and CRM', body: 'Automatic WhatsApp and email messages reply to new leads in minutes. Zapier connects the ads, forms and CRM, so every lead lands in the CRM without copy-pasting.', items: ['WhatsApp automation', 'Email automation', 'Zapier'] },
     ],
   },
 
@@ -257,26 +247,26 @@ export const site = {
     label: '05 / Experience',
     heading: 'Experience',
     roles: [
-      { company: 'A Bunch of Creatives FZE', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'Jun 2026 – Present', highlight: 'Run paid campaigns for several business units and clients (real estate, a creative studio, a global event and a consumer brand), with tracking set up across every account.' },
-      { company: 'MGI Prime Real Estate', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'May 2025 – Mar 2026', highlight: 'Took serious leads from under 1% to a steady 25–35%. Managed AED 70–100K a month across Google, Meta, DV360 and LinkedIn, with Looker Studio dashboards reporting to the Chairman and VP.' },
-      { company: 'Qemat Al Ebdaa Real Estate', place: 'Dubai', title: 'Digital Marketing Manager', dates: 'Mar 2023 – May 2025', highlight: 'Built the digital marketing function from zero. Reached Top 5 broker status with Vincitore, held a 20–30% lead qualification rate, and grew website traffic 38% in 4 months.' },
-      { company: 'Fighter Group of Companies', place: 'Sialkot', title: 'Digital Marketing Manager – B2B', dates: 'Feb 2022 – Mar 2023', highlight: 'Found wholesale buyers in the UK, Canada and Europe for an export manufacturer, through Google Ads, LinkedIn and email.' },
-      { company: 'Capslock Software House', place: 'Lahore', title: 'Digital Marketing Manager – Growth & SEO', dates: 'May 2021 – Feb 2022', highlight: 'Ran Google, LinkedIn and Meta campaigns for SaaS and e-commerce clients, plus landing pages and SEO.' },
+      { company: 'A Bunch of Creatives FZE', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'Jun 2026 – Present', highlight: 'I run paid campaigns for several business units and clients: real estate, a creative studio, a global event and a consumer brand. I set up tracking on every account. [NUMBER NEEDED: one result, budget range or account count]' },
+      { company: 'MGI Prime Real Estate', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'May 2025 – Mar 2026', highlight: 'Took qualified leads from under 1% to a steady 25–35%. Managed AED 70–100K a month across Google, Meta, DV360 and LinkedIn. Built Looker Studio dashboards for the Chairman and VP.' },
+      { company: 'Qemat Al Ebdaa Real Estate', place: 'Dubai', title: 'Digital Marketing Manager', dates: 'Mar 2023 – May 2025', highlight: 'Built the digital marketing function from zero. Reached Top 5 broker status with Vincitore. Held a 20–30% qualified lead rate and grew website traffic 38% in 4 months.' },
+      { company: 'Fighter Group of Companies', place: 'Sialkot', title: 'Digital Marketing Manager, B2B', dates: 'Feb 2022 – Mar 2023', highlight: 'Found wholesale buyers in the UK, Canada and Europe for an export manufacturer, through Google Ads, LinkedIn and email.' },
+      { company: 'Capslock Software House', place: 'Lahore', title: 'Digital Marketing Manager, Growth and SEO', dates: 'May 2021 – Feb 2022', highlight: 'Ran Google, LinkedIn and Meta campaigns for SaaS and e-commerce clients. Built landing pages and handled SEO.' },
       { company: 'Intrazix', place: 'Lahore', title: 'Digital Marketing Specialist', dates: 'Dec 2019 – Apr 2021', highlight: 'Managed Google and Meta campaigns and SEO for client websites on WordPress and Shopify.' },
     ],
     certsHeading: 'Certifications',
     certs: [
-      'Google Ads Search — Google Skillshop, 2025',
-      'Fundamentals of Digital Marketing — Google Skillshop, 2022',
-      'Advertising with Meta — Coursera, 2021',
-      'Digital Marketing — HubSpot, 2020',
+      'Google Ads Search, Google Skillshop, 2025',
+      'Fundamentals of Digital Marketing, Google Skillshop, 2022',
+      'Advertising with Meta, Coursera, 2021',
+      'Digital Marketing, HubSpot, 2020',
     ],
-    education: 'BSc Software Engineering — Superior University, 2016–2020',
-    cvLink: 'Download full CV (PDF)',
+    education: 'BSc Software Engineering, Superior University, 2016–2020',
+    cvLink: 'View my CV (PDF)',
   },
 
   // ---------- 11. Testimonials ----------
-  // Text kept from the current site, typos fixed.
+  // The clients' own words. Don't edit the quotes.
   testimonials: {
     label: '06 / Clients',
     heading: 'What clients say',
@@ -285,24 +275,26 @@ export const site = {
       { quote: "ShahRukh helped me scale up my real estate leads using Meta Ads for Damac and Danube off-plan projects. I started getting high-quality inquiries from clients not only in India but also from the Indian community in the USA, Canada and the UAE. His strategies are precise, and he's always proactive with optimizations. Highly dependable and results-driven!", name: 'Amit Raj', role: 'Off-Plan Specialist' , sector: 'Real estate', caseStudy: '' },
       { quote: 'ShahRukh managed Meta Ads campaigns for me targeting off-plan properties in Dubai. Thanks to his expertise, I started receiving high-quality leads from Arabic-speaking clients in the UAE, Syria and other Middle Eastern countries. He understands how to connect with our audience and delivers results consistently. Very professional and knowledgeable!', name: 'Fadi Al-Khatib', role: 'Real Estate Broker' , sector: 'Real estate', caseStudy: '' },
       { quote: 'We partnered with ShahRukh to manage our Google Ads campaigns for off-plan projects by Emaar, Damac, Vincitore and Danube. Beyond just ads, he optimized our landing pages and implemented effective CRO strategies, which significantly improved our conversion rates. His expertise in targeting, keyword optimization and user experience helped us attract highly qualified leads from diverse markets. ShahRukh is a professional, data-driven asset to any real estate marketing team.', name: 'Syed Imran Siddiqui', role: 'CEO, Real Estate Brokerage' , sector: 'Real estate', caseStudy: '' },
-      { quote: 'ShahRukh expertly managed our lead generation campaigns, helping us connect with the right audience in the Muscat market. His strategic approach and continuous optimization brought us a steady flow of high-quality leads. Working with him has been smooth and professional, exactly what we needed to grow our business.', name: 'Kaleem', role: 'Co-Founder, MITC Muscat (interior design & renovation, Oman)' , sector: 'Services', caseStudy: '' },
+      { quote: 'ShahRukh expertly managed our lead generation campaigns, helping us connect with the right audience in the Muscat market. His strategic approach and continuous optimization brought us a steady flow of high-quality leads. Working with him has been smooth and professional, exactly what we needed to grow our business.', name: 'Kaleem', role: 'Co-Founder, MITC Muscat (interior design and renovation, Oman)' , sector: 'Services', caseStudy: '' },
       { quote: 'ShahRukh managed our Google Ads campaigns with great expertise. His targeted approach helped us attract the right customers looking for renovation and maintenance services. Thanks to his ongoing optimization, we saw a steady increase in inquiries. Communication was clear and professional throughout.', name: 'Muhammad Asif', role: 'Owner, ModernNest Renovation' , sector: 'Services', caseStudy: '' },
       // [NEEDS: new testimonial]
       // When you have it, copy one line above, paste it here and change the text.
     ],
   },
 
-  // ---------- 12. FAQ ----------
+  // ---------- 12. FAQ (also sent to Google as FAQ data, word for word) ----------
   faq: {
     label: '11 / FAQ',
     heading: 'Questions people ask first',
     items: [
-      { q: 'Do you take on projects?', a: 'Yes, I take on selected freelance and consulting projects. Message me with what you have in mind.' },
+      { q: 'Do you take on projects?', a: 'Yes. I take on a small number of freelance and consulting projects. Message me with what you have in mind.' },
+      { q: 'Are you open to a full-time role?', a: 'Yes, in Dubai or remote. My CV is one click away, and email is best for anything formal.' },
       { q: 'Do you work with smaller businesses?', a: "Yes, if the budget fits the goal. I'll tell you honestly what makes sense before you spend anything." },
-      { q: 'What does it cost?', a: 'It depends on how many platforms you need and how big your ad budget is. After a 15-minute call you get a clear price before anything starts.' },
-      { q: 'How much should I spend on ads?', a: "It depends on your business and your area. I've managed budgets from small local campaigns up to AED 100K+ a month, and I'll tell you honestly if your budget is too small for the goal." },
+      { q: 'What does it cost?', a: 'It depends on how many platforms you need and how big your ad budget is. After a 15-minute call, you get a clear price before anything starts.' },
+      { q: 'How much should I spend on ads?', a: "It depends on your business and your area. I've managed budgets from small local campaigns up to AED 100K a month. I'll tell you honestly if your budget is too small for the goal." },
       { q: 'Who owns the ad accounts?', a: 'You do. Everything is set up in your name, and you can remove my access at any time.' },
       { q: 'How soon will I see results?', a: 'Setup takes the first 1–2 weeks. Most accounts need 4–6 weeks of real data before results are steady.' },
+      { q: 'What counts as a qualified lead?', a: 'A lead your sales team accepts as a real buyer. We agree the exact rule at the start, for example budget, timeline and a working phone number, and I report against it every month.' },
     ],
   },
 
@@ -312,27 +304,52 @@ export const site = {
     heading: "Let's talk about your business.",
     body: 'Pick the option that fits. I reply within one working day.',
     formHeading: 'Or send a message',
-    project: { label: 'Have a project?', body: 'Tell me what you sell and where you are stuck.', cta: 'WhatsApp me' },
-    employer: { label: 'Recruiter or employer?', body: 'My full CV, and email for anything formal.', cta: 'View my CV' },
+    project: { label: 'Have a project?', body: "Tell me what you sell and where you're stuck.", cta: 'WhatsApp me' },
+    employer: { label: 'Hiring?', body: 'My CV, and email for anything formal.', cta: 'View my CV (PDF)' },
   },
 
   // ---------- Real estate page (/real-estate), for brokerages and developers ----------
   realEstate: {
-    seoTitle: 'Real Estate Performance Marketing in Dubai | ShahRukh Sulehry',
-    seoDescription: '3+ years marketing Dubai off-plan and brokerage projects: lead qualification from under 1% to 25–35% at MGI Prime, and Top 5 broker status with Vincitore at Qemat Al Ebdaa.',
-    label: 'Real estate',
-    heading: 'Marketing for Dubai brokerages and developers',
-    intro: '3+ years in Dubai real estate, in-house at two brokerages and for brokers directly. Off-plan launches, lead quality and fast follow-up are what I know best.',
+    seoTitle: 'Real Estate Performance Marketing Dubai | ShahRukh Sulehry',
+    seoDescription: 'Google and Meta ads for Dubai brokerages and developers. Qualified leads from under 1% to 25–35% at MGI Prime, with tracking and fast WhatsApp follow-up.',
+    ogTitle: 'Real estate marketing for Dubai brokerages and developers',
+    ogDescription: 'Fewer leads. Better leads. Qualified leads from under 1% to 25–35% at a Dubai brokerage.',
+    label: 'Real estate · Dubai',
+    heading: 'Real estate marketing for Dubai brokerages and developers',
+    intro: '3+ years in Dubai real estate, in-house at two brokerages and for brokers directly. Off-plan launches, qualified leads and fast follow-up are what I know best.',
+    cta: 'Talk about your next launch',
+    whatsappMessage: "Hi ShahRukh, I'd like to talk about a real estate launch.",
+    pitchHeading: 'Fewer leads. Better leads.',
+    pitch: "Most brokerages get plenty of leads. Few of them buy, and agents spend the day calling numbers that never pick up. I fix that in four places: what the ads are asked to find, the tracking that tells them who's real, the lead form, and how fast a new lead hears back.",
     caseSlug: 'mgi-prime-lead-quality',
+    featured: {
+      tag: 'Case study · Real estate · 2025–2026',
+      title: 'Qualified leads from under 1% to 25⁠–⁠35% at MGI Prime',
+      summary: 'Leads came in, but almost none became buyers. I changed what the ads were asked to find, fixed the tracking and connected follow-up to the CRM.',
+      stats: [
+        { label: 'Qualified leads', value: 'Under 1% → 25–35%' },
+        { label: 'Monthly ad spend', value: 'AED 70–100K a month' },
+        { label: 'Sales team', value: 'Better leads within days' },
+      ],
+    },
     rolesHeading: 'In-house real estate roles',
     roles: ['MGI Prime Real Estate', 'Qemat Al Ebdaa Real Estate'],
+    doHeading: 'What I do for real estate teams',
+    doItems: [
+      'Off-plan launch campaigns on Meta and Google, with a landing page for each project',
+      "Lead forms that filter out people who aren't buying, without killing volume",
+      'Meta Conversions API, so the ads learn from qualified leads, not every form fill',
+      'WhatsApp and CRM follow-up, so agents get the lead in minutes',
+      'A Looker Studio dashboard that shows cost per qualified lead by project',
+    ],
     testimonialsHeading: 'What brokers say',
-    cta: 'Talk about your next launch',
+    ctaHeading: 'Planning a launch?',
+    ctaText: "Send me the project and the budget. I'll tell you how I'd run it.",
   },
 
   // ---------- Footer ----------
   footer: {
-    tagline: 'Performance Marketing · Dubai, UAE',
+    tagline: 'Performance marketing · Dubai, UAE',
   },
 } as const
 
@@ -340,220 +357,305 @@ export const site = {
 //  CASE STUDIES — each one gets its own page at /work/<slug>
 //  To add one: copy the whole { ... } block, paste it below,
 //  change the slug and the text.
+//  Anything with [NUMBER NEEDED: ...], [DETAIL NEEDED: ...] or
+//  [DEFINITION NEEDED: ...] is hidden on the site until you fill it in.
 // ============================================================
 export type CaseStudy = {
   slug: string
-  client: string
-  title: string
+  client: string // shown on the Work card cover
+  cardTag: string // small line on the Work card
+  title: string // the page's H1
   summary: string
   industry: string
   sector: 'Real estate' | 'E-commerce' | 'Services' | 'Events' // used by the Work filter tabs
   platforms: string
   year: string
-  highlight: string
+  highlight: string // the result line on the Work card
   seoTitle: string
   seoDescription: string
-  meta: string
-  results: { metric: string; figure: string }[]
-  sections: { heading: string; paragraphs?: string[]; bullets?: string[] }[]
+  ogTitle: string
+  ogDescription: string
+  eyebrow: string
+  snapshot: { label: string; value: string }[]
+  glance: { label: string; value: string }[]
+  sections: { heading: string; paragraphs?: string[]; bullets?: string[]; steps?: { title: string; body: string }[] }[]
+  results: { metric: string; before: string; after: string }[]
+  measured: string[] // "How I measured it", one sentence per line
+  learned: string
   cta: string
+  ctaText: string
+  moreLink?: { label: string; href: string }
 }
 
 export const caseStudies: CaseStudy[] = [
   {
-    // Written by ShahRukh, 2026-11-23. His own full-time role, so the company is named.
+    // His own full-time role, so the company is named.
     slug: 'mgi-prime-lead-quality',
-    client: 'MGI Prime Real Estate (full-time role)',
-    title: 'From 1 in 200 serious buyers to 25\u2060–\u206035% qualified leads', // \u2060 keeps 25–35% on one line
-    summary: 'At MGI Prime, the leads coming in rarely turned into buyers. I changed what the ads were asked to find, fixed the tracking, and connected follow-up to the CRM.',
+    client: 'MGI Prime Real Estate',
+    cardTag: 'Real estate · 2025–2026 · Full-time role',
+    title: 'Qualified leads from under 1% to 25⁠–⁠35% in 2 months', // ⁠ keeps 25–35% on one line
+    summary: 'Leads came in, but almost none became buyers. I changed what the ads were asked to find, fixed the tracking and connected follow-up to the CRM.',
     industry: 'Real estate',
     sector: 'Real estate',
-    platforms: 'Meta, Google Ads, WhatsApp, CRM',
+    platforms: 'Meta · Google Ads · WhatsApp · CRM',
     year: '2025–2026',
-    highlight: 'Lead qualification from under 1% to a steady 25–35%',
-    seoTitle: 'MGI Prime Lead Quality Case Study | ShahRukh Sulehry',
-    seoDescription: 'How I took lead qualification at a Dubai real estate brokerage from about 1 serious buyer in 200 leads to 25–35%, by changing the campaign goal, the tracking and the follow-up.',
-    meta: 'MGI Prime Real Estate · Dubai · May 2025 – Mar 2026 · Full-time, Senior Performance Marketing Specialist',
-    results: [
-      { metric: 'Lead qualification', figure: 'Under 1% to 25–35%' },
-      { metric: 'Monthly ad spend', figure: 'AED 70–100K' },
-      { metric: 'Sales team feedback', figure: 'Better leads within days of the change' },
+    highlight: 'Qualified leads from under 1% to a steady 25–35%',
+    seoTitle: 'Real Estate Leads Case Study, Dubai | ShahRukh Sulehry',
+    seoDescription: 'How I took qualified leads at a Dubai real estate brokerage from under 1% to 25–35%, by changing the campaign goal, the tracking and the follow-up.',
+    ogTitle: 'Qualified leads from under 1% to 25–35% at a Dubai brokerage',
+    ogDescription: 'The fix was not more budget. It was what the ads were asked to find, and the signal that told them who was real.',
+    eyebrow: 'Case study · Real estate · Dubai',
+    snapshot: [
+      { label: 'Client', value: 'MGI Prime Real Estate, a Dubai brokerage' },
+      { label: 'Market', value: 'Dubai off-plan and secondary property' },
+      { label: 'Platforms', value: 'Meta, Google Ads, DV360, LinkedIn' },
+      { label: 'Budget', value: 'AED 70–100K a month' },
+      { label: 'My role', value: 'Senior Performance Marketing Specialist, full-time' },
+      { label: 'Duration', value: 'May 2025 – Mar 2026' },
+    ],
+    glance: [
+      { label: 'Qualified leads', value: 'Under 1% → 25–35%' },
+      { label: 'Monthly ad spend', value: 'AED 70–100K' },
+      { label: 'First sign of change', value: 'Better leads within days, according to the sales team' },
     ],
     sections: [
       {
-        heading: 'The situation',
-        paragraphs: [
-          "Leads were coming in through WhatsApp campaigns on Meta's engagement objective. Placements were left on automatic, Audience Network included, and there was no Conversions API. About 1 in 200 leads was a serious buyer.",
+        heading: 'The problem',
+        paragraphs: ['About 1 in 200 leads was a serious buyer. The sales team was calling names and numbers that went nowhere.'],
+      },
+      {
+        heading: 'What I found in the audit',
+        bullets: [
+          'Meta campaigns ran on the engagement objective, sending people to WhatsApp. That finds people who chat, not people who buy.',
+          'Placements were on automatic, including Audience Network, which brings cheap, low-intent clicks.',
+          'There was no Conversions API, so Meta had no signal about which leads were real.',
         ],
       },
       {
         heading: 'What I changed',
-        bullets: [
-          "Moved Meta from the engagement objective to the Leads objective, with lead forms of 2–4 questions built campaign by campaign for each project and audience.",
-          'Set placements deliberately and removed Audience Network.',
-          'Launched Google Ads and Meta campaigns that send people to dedicated landing pages.',
-          'Set up the Conversions API and changed the optimisation goal to qualified leads, so the ads learned from the leads sales wanted, not every form fill.',
-          'Connected WhatsApp (Interakt) and email follow-up to the CRM, so every lead was answered quickly and tracked through to the sales team.',
-          'Built Looker Studio dashboards showing cost per lead and qualified leads, reported to Chairman and VP level.',
-        ],
-      },
-      {
-        heading: 'The result',
-        paragraphs: [
-          'Within days, the sales team started getting better leads. Qualification rose from under 1% to a steady 25–35%, on AED 70–100K a month across Google, Meta, DV360 and LinkedIn.',
-        ],
-      },
-      {
-        heading: 'Why it mattered',
-        paragraphs: [
-          'The fix was not more budget. It was changing what the ads were asked to find and giving them a signal that separates a serious buyer from a form fill. I start every account by checking those two things.',
+        steps: [
+          { title: 'Tracking', body: 'I set up the Meta Conversions API and changed the optimisation goal to qualified leads. The ads learned from the leads sales wanted, not from every form fill.' },
+          { title: 'Structure', body: 'I moved Meta from engagement to the Leads objective. I set placements by hand and removed Audience Network. I launched Google Ads and Meta campaigns that send people to dedicated landing pages for each project.' },
+          { title: 'Creative and forms', body: "I built lead forms of 2–4 questions, campaign by campaign, for each project and audience. A short form keeps volume up. The right questions filter out people who aren't buying." },
+          { title: 'Follow-up', body: 'I connected WhatsApp (Interakt) and email follow-up to the CRM. Every lead got a fast reply and was tracked through to the sales team.' },
+          { title: 'Reporting', body: 'I built Looker Studio dashboards showing cost per lead and qualified leads, reported to the Chairman and VP.' },
         ],
       },
     ],
-    cta: 'Want this audit on your leads?',
+    results: [
+      { metric: 'Qualified lead rate', before: 'Under 1% (about 1 in 200)', after: 'A steady 25–35%' },
+      { metric: 'Cost per qualified lead', before: '[NUMBER NEEDED: AED]', after: '[NUMBER NEEDED: AED]' },
+      { metric: 'Monthly ad spend', before: '[NUMBER NEEDED: AED before]', after: 'AED 70–100K' },
+      { metric: 'Time to result', before: '', after: '2 months' },
+    ],
+    measured: [
+      "Qualified lead: [DEFINITION NEEDED: the rule MGI's sales team used, for example budget confirmed, timeline under 6 months, reachable by phone].",
+      'Rate = qualified leads ÷ all leads in the CRM for the same period.',
+    ],
+    learned: 'The fix was not more budget. It was changing what the ads were asked to find, and giving them a signal that separates a serious buyer from a form fill. I start every account by checking those two things.',
+    cta: 'Getting leads that never buy?',
+    ctaText: "I'll check your campaign goal and tracking first. It takes a 15-minute call.",
+    moreLink: { label: 'More real estate work', href: '/real-estate' },
   },
   {
-    // Written by ShahRukh, 2026-11-23. Freelance client.
+    // Freelance client.
     slug: 'bevita-ecommerce-roas',
     client: 'BeVita.Pk',
-    title: 'From 2.3 to 6.1 ROAS in under 3 months',
-    summary: 'An online store selling imported international health and wellness brands in Pakistan. I started with awareness, explaining why people need the products, and ROAS rose from 2.3 to 6.1.',
-    industry: 'E-commerce, health and wellness',
+    cardTag: 'E-commerce · 2023–2024 · Freelance',
+    title: 'Return on ad spend from 2.3 to 6.1 in under 3 months',
+    summary: 'An online store in Pakistan selling imported health and wellness brands. I explained the products first, then sold them.',
+    industry: 'E-commerce',
     sector: 'E-commerce',
-    platforms: 'Meta, TikTok',
+    platforms: 'Meta · TikTok',
     year: '2023–2024',
-    highlight: 'ROAS from 2.3 to 6.1 in under 3 months',
-    seoTitle: 'BeVita.Pk E-commerce Case Study | ShahRukh Sulehry',
-    seoDescription: 'How ROAS for an imported health and wellness store in Pakistan rose from 2.3 to 6.1 in under 3 months on Meta and TikTok, by explaining the products before selling them.',
-    meta: 'BeVita.Pk · Pakistan · 2023–2024 · Freelance, 10 months',
-    results: [
-      { metric: 'ROAS (sales for every 1 spent on ads)', figure: '2.3 to 6.1' },
-      { metric: 'Timeframe', figure: 'Under 3 months' },
-      { metric: 'Worked together', figure: '10 months' },
+    highlight: 'Return on ad spend from 2.3 to 6.1 in under 3 months',
+    seoTitle: 'E-commerce ROAS Case Study: 2.3 to 6.1 | ShahRukh Sulehry',
+    seoDescription: 'How return on ad spend for a health and wellness store in Pakistan rose from 2.3 to 6.1 in under 3 months on Meta and TikTok.',
+    ogTitle: 'Return on ad spend from 2.3 to 6.1 in under 3 months',
+    ogDescription: "For products people need explained, selling harder isn't the fix. Explaining first is.",
+    eyebrow: 'Case study · E-commerce · Pakistan',
+    snapshot: [
+      { label: 'Client', value: 'BeVita.Pk, an online store selling imported health and wellness brands' },
+      { label: 'Market', value: 'Pakistan (figures in PKR)' },
+      { label: 'Platforms', value: 'Meta, TikTok' },
+      { label: 'Budget', value: '[NUMBER NEEDED: PKR a month]' },
+      { label: 'My role', value: 'Freelance, running strategy and campaigns' },
+      { label: 'Duration', value: '10 months, 2023–2024' },
+    ],
+    glance: [
+      { label: 'Return on ad spend', value: '2.3 → 6.1' },
+      { label: 'Timeframe', value: 'Under 3 months' },
+      { label: 'Worked together', value: '10 months' },
     ],
     sections: [
       {
-        heading: 'The situation',
-        paragraphs: [
-          'BeVita.Pk sells imported international brands of multivitamins, protein, zinc and other wellness products in Pakistan. When I started, ROAS was 2.3. These are products people need to understand before they buy: what they do and why they need them.',
-        ],
+        heading: 'The problem',
+        paragraphs: ["BeVita.Pk sells imported multivitamins, protein, zinc and other wellness products. When I started, return on ad spend was 2.3. People didn't know what the products did or why they needed them, so sales ads alone weren't working."],
       },
       {
-        heading: 'What I did',
+        heading: 'What I found in the audit',
         bullets: [
-          'Started with awareness on Meta and TikTok: ads and content that explain why people need each product, before asking for the sale.',
-        ],
-      },
-      {
-        heading: 'The result',
-        paragraphs: ['ROAS rose from 2.3 to 6.1 in under 3 months.'],
-      },
-      {
-        heading: 'Why it mattered',
-        paragraphs: [
-          'For products people need explained, selling harder is not the fix. Explaining first means the sales ads reach buyers who already understand why they need the product.',
-        ],
-      },
-    ],
-    cta: 'Selling products that need explaining?',
-  },
-  {
-    slug: 'home-maintenance-google-ads',
-    client: 'Home maintenance company',
-    title: '19% cheaper leads and 40% more quality leads in about a month',
-    summary:
-      'A home maintenance company was running Google Ads to an average website with no GA4, broken tracking, and budget wasted on broad match keywords. I fixed the keywords, the tracking and the website.',
-    industry: 'Home services',
-    sector: 'Services',
-    platforms: 'Google Ads, GA4, Google Tag Manager',
-    year: '2023–2024',
-    highlight: '19% cheaper leads and 40% more quality leads within about a month',
-    seoTitle: 'Home Maintenance Google Ads Case Study | ShahRukh Sulehry',
-    seoDescription:
-      'How fixing keywords, tracking and the website made leads 19% cheaper and 40% better for a home maintenance company within about a month.',
-    meta: 'Home maintenance company · 2023–2024 · Freelance',
-    results: [
-      { metric: 'Cost per lead', figure: '19% cheaper' },
-      { metric: 'Quality leads', figure: '40% more' },
-      { metric: 'Timeframe', figure: 'Within about a month' },
-    ],
-    sections: [
-      {
-        heading: 'The situation',
-        paragraphs: [
-          'Google Ads were sending people to an average website. GA4 had never been set up, tracking was broken, and a lot of the budget was going to broad match keywords.',
+          'These are products people need to understand before they buy.',
+          'The ads asked for the sale before explaining the product.',
+          '[DETAIL NEEDED: anything you found in tracking or account setup, for example pixel errors, missing purchase events, catalogue issues]',
         ],
       },
       {
         heading: 'What I changed',
-        bullets: [
-          'Set up GA4 properly, since there was none.',
-          'Fixed the tracking with a proper Google Tag Manager setup.',
-          'Replaced broad match with keyword research based on search volume, then phrase and exact match.',
-          'Turned the website into a conversion-focused one, with the changes aimed at getting more calls and enquiries.',
-        ],
-      },
-      {
-        heading: 'The result',
-        paragraphs: ['Within about a month, leads were 19% cheaper and the number of quality leads was up 40%.'],
-      },
-      {
-        heading: 'Why it mattered',
-        paragraphs: [
-          'I changed what the ads searched for and made sure every lead was measured, so the numbers could be trusted.',
+        steps: [
+          { title: 'Tracking', body: '[DETAIL NEEDED: what you set up, for example Meta pixel and Conversions API purchase events, TikTok pixel]' },
+          { title: 'Structure', body: 'I started with awareness on Meta and TikTok before running sales ads. [DETAIL NEEDED: how people moved from awareness to purchase, for example retargeting video viewers]' },
+          { title: 'Creative', body: 'Ads and content that explain what each product does and why people need it, before asking for the sale.' },
+          { title: 'Follow-up', body: '[DETAIL NEEDED: any WhatsApp, email or cart reminder setup. Delete this step if there was none.]' },
         ],
       },
     ],
+    results: [
+      { metric: 'Return on ad spend', before: '2.3', after: '6.1' },
+      { metric: 'Timeframe', before: '', after: 'Under 3 months' },
+      { metric: 'Monthly revenue from ads', before: '[NUMBER NEEDED: PKR]', after: '[NUMBER NEEDED: PKR]' },
+    ],
+    measured: [
+      'Return on ad spend = revenue from ad-attributed orders ÷ ad spend, both in PKR.',
+      'A ROAS of 6.1 means PKR 6.10 in sales for every PKR 1 spent on ads.',
+      '[DETAIL NEEDED: source, for example Meta Ads Manager or Shopify]',
+    ],
+    learned: "For products people need explained, selling harder isn't the fix. Explaining first means the sales ads reach buyers who already know why they need the product.",
+    cta: 'Selling products that need explaining?',
+    ctaText: "Tell me what you sell. I'll tell you honestly whether ads can make it pay.",
+    moreLink: { label: 'See my services', href: '/#services' },
+  },
+  {
+    // Client name kept private.
+    slug: 'home-maintenance-google-ads',
+    client: 'Home maintenance company',
+    cardTag: 'Home services · 2023–2024 · Freelance',
+    title: '19% lower cost per lead and 40% more qualified leads in about a month',
+    summary: 'Google Ads were sending people to a weak website, with no GA4, broken tracking and budget lost on broad match keywords. I fixed the keywords, the tracking and the website.',
+    industry: 'Home services',
+    sector: 'Services',
+    platforms: 'Google Ads · GA4 · Google Tag Manager',
+    year: '2023–2024',
+    highlight: '19% lower cost per lead and 40% more qualified leads, within about a month',
+    seoTitle: 'Home Services Google Ads Case Study | ShahRukh Sulehry',
+    seoDescription: 'How fixing keywords, tracking and the website gave a home maintenance company 19% lower cost per lead and 40% more qualified leads within about a month.',
+    ogTitle: '19% lower cost per lead and 40% more qualified leads in about a month',
+    ogDescription: "No GA4, broken tracking and broad match keywords. Here's what I fixed first.",
+    eyebrow: 'Case study · Home services',
+    snapshot: [
+      { label: 'Client', value: 'A home maintenance company (name kept private)' },
+      { label: 'Market', value: '[DETAIL NEEDED: city and country]' },
+      { label: 'Platforms', value: 'Google Ads, GA4, Google Tag Manager' },
+      { label: 'Budget', value: '[NUMBER NEEDED: currency, a month]' },
+      { label: 'My role', value: 'Freelance, Google Ads and tracking' },
+      { label: 'Duration', value: '[DETAIL NEEDED: months], 2023–2024' },
+    ],
+    glance: [
+      { label: 'Cost per lead', value: '19% lower' },
+      { label: 'Qualified leads', value: '40% more' },
+      { label: 'Timeframe', value: 'Within about a month' },
+    ],
+    sections: [
+      {
+        heading: 'The problem',
+        paragraphs: ["The company was paying for Google Ads but couldn't tell which ones brought work. Too much budget went on searches from people who were never going to book."],
+      },
+      {
+        heading: 'What I found in the audit',
+        bullets: [
+          'GA4 had never been set up.',
+          "Tracking was broken, so the leads Google reported couldn't be trusted.",
+          'Much of the budget went on broad match keywords.',
+          "The ads sent people to a weak website that didn't push them to call or enquire.",
+        ],
+      },
+      {
+        heading: 'What I changed',
+        steps: [
+          { title: 'Tracking', body: 'I set up GA4 from scratch and rebuilt tracking in Google Tag Manager, so every call and enquiry was measured.' },
+          { title: 'Structure', body: 'I replaced broad match with keyword research based on search volume, then used phrase and exact match.' },
+          { title: 'Website', body: 'I changed the website to focus on getting calls and enquiries. [DETAIL NEEDED: the main changes, for example click-to-call button, shorter form, service pages]' },
+        ],
+      },
+    ],
+    results: [
+      { metric: 'Cost per lead', before: '[NUMBER NEEDED]', after: '19% lower' },
+      { metric: 'Qualified leads a month', before: '[NUMBER NEEDED]', after: '40% more' },
+      { metric: 'Timeframe', before: '', after: 'Within about a month' },
+    ],
+    measured: [
+      'Lead: a call or enquiry form tracked in GA4.',
+      'Qualified lead: [DEFINITION NEEDED: for example a real job request in the service area].',
+      'Both compared to the month before the changes.',
+    ],
+    learned: 'Once every lead was measured, the numbers could be trusted. Then cutting the wrong searches lowered the cost of each lead and raised the quality.',
     cta: 'Is your Google Ads budget going to the wrong searches?',
+    ctaText: "I'll check your keywords and tracking in a 15-minute call.",
+    moreLink: { label: 'Ads and tracking audit', href: '/#services' },
   },
   {
     // Client name kept private on purpose. Never add the client's name, budget or sign-up numbers.
     slug: 'global-summit-campaign',
     client: 'Major international summit',
-    title: 'Global event campaign',
-    summary: 'Multi-platform ads for a major international summit, reaching four different audiences over a three-month run-up.',
+    cardTag: 'Events · 2026',
+    title: 'Four audiences, four platforms, three months: a summit campaign run end to end',
+    summary: 'Ads across Meta, LinkedIn, Google and TikTok for four audiences: visitors, delegates, students and officials. I planned, ran and reported every campaign.',
     industry: 'Events',
     sector: 'Events',
-    platforms: 'Meta, LinkedIn, Google, TikTok and more',
+    platforms: 'Meta · LinkedIn · Google · TikTok',
     year: '2026',
-    highlight: 'Audited the whole setup early so the budget went where it should',
-    seoTitle: 'Global Event Campaign Case Study | ShahRukh Sulehry',
-    seoDescription: 'How a multi-platform ad campaign for a major international summit was planned, run and reported.',
-    meta: 'Global event · Middle East · 2026',
-    results: [
-      { metric: 'Platforms', figure: 'Meta, LinkedIn, Google, TikTok and more' },
-      { metric: 'Audiences', figure: 'Visitors, delegates, students and officials' },
-      { metric: 'My role', figure: 'Planning, daily management and reporting' },
+    highlight: 'Four audiences, four platforms, one checked setup from ad to sign-up.',
+    seoTitle: 'Summit Ad Campaign Case Study | ShahRukh Sulehry',
+    seoDescription: 'How I planned, ran and reported a multi-platform ad campaign for a major international summit, across four audiences in three months.',
+    ogTitle: 'A summit campaign across four audiences and four platforms',
+    ogDescription: 'Meta, LinkedIn, Google and TikTok. Visitors, delegates, students and officials. Planned, run and reported end to end.',
+    eyebrow: 'Case study · Events · Middle East · 2026',
+    snapshot: [
+      { label: 'Client', value: 'A major international summit (name kept private)' },
+      { label: 'Market', value: 'Middle East, with international audiences' },
+      { label: 'Platforms', value: 'Meta, LinkedIn, Google, TikTok' },
+      { label: 'Budget', value: '[NUMBER NEEDED: AED range]' },
+      { label: 'My role', value: 'Planning, daily management and reporting' },
+      { label: 'Duration', value: '3-month run-up, 2026' },
+    ],
+    glance: [
+      { label: 'Audiences', value: 'Visitors, delegates, students and officials' },
+      { label: 'Goals', value: 'Sign-ups, plus awareness for awards, exhibitors and speakers' },
+      { label: 'Result', value: '[NUMBER NEEDED]' },
     ],
     sections: [
       {
         heading: 'The brief',
-        paragraphs: [
-          'A major international summit needed sign-ups from four different audiences, plus awareness for its awards, exhibitors and speakers, over a three-month run-up.',
-        ],
+        paragraphs: ['The summit needed sign-ups from four different audiences, plus awareness for its awards, exhibitors and speakers, in three months.'],
+      },
+      {
+        heading: 'What I found in the audit',
+        paragraphs: ['I checked the full path early, from ad to sign-up page to tracking, before money went out. [DETAIL NEEDED: one or two issues you found and fixed, for example a broken registration event]'],
       },
       {
         heading: 'What I did',
-        bullets: [
-          'Planned a separate campaign for each audience and each goal, so every message reached the right people.',
-          'Ran the campaigns day to day across several platforms at once.',
-          'Checked the full setup early, from ad to sign-up page to tracking, and corrected issues before they cost money.',
-        ],
-      },
-      {
-        heading: 'Reporting',
-        bullets: [
-          'Clear reports for every platform, in a format the team could use straight away.',
-          'Platform numbers checked against the event’s own records, so the reporting could be trusted.',
-        ],
-      },
-      {
-        heading: 'Why it matters',
-        paragraphs: [
-          'Large, multi-audience campaigns go wrong quietly. I handle them end to end, from setup to the final report.',
+        steps: [
+          { title: 'Tracking', body: 'I checked every step from ad to sign-up page and fixed issues before they cost money.' },
+          { title: 'Structure', body: 'I planned a separate campaign for each audience and each goal, so every message reached the right people.' },
+          { title: 'Daily management', body: 'I ran the campaigns day to day across several platforms at once.' },
+          { title: 'Reporting', body: "I sent clear reports for every platform, in a format the team could use straight away. I checked platform numbers against the event's own registration records, so the reporting could be trusted." },
         ],
       },
     ],
+    results: [
+      { metric: 'Registrations', before: '', after: '[NUMBER NEEDED]' },
+      { metric: 'Cost per registration', before: '', after: '[NUMBER NEEDED: AED]' },
+      { metric: 'Audiences reached', before: '', after: '4' },
+    ],
+    measured: ["Registration: [DEFINITION NEEDED: completed sign-up in the event's own system, matched to platform data]"],
+    learned: "Large campaigns with several audiences go wrong quietly. Checking the setup early, and checking platform numbers against the event's own records, is what keeps the budget honest.",
     cta: 'Running an event or a launch?',
+    ctaText: "Tell me the date and the audiences. I'll tell you what it takes.",
   },
 ]
+
+/** Hides [NUMBER NEEDED: …], [DETAIL NEEDED: …] and [DEFINITION NEEDED: …] until real information is filled in. */
+export const filled = (text: string) => {
+  const t = text.replace(/\s*\[(?:NUMBER|DETAIL|DEFINITION) NEEDED[^\]]*\]\.?,?\s*/g, ' ').trim()
+  return t.endsWith(':') ? '' : t // a label with nothing after it ("Qualified lead:") is hidden too
+}

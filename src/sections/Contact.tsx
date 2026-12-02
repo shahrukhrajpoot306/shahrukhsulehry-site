@@ -87,16 +87,16 @@ export function Contact() {
         {/* Two paths: clients go to WhatsApp, employers to the CV and email */}
         <div className="grid gap-4">
           <div className="rounded-3xl border border-signal/40 bg-signal/[0.06] p-6 sm:p-8">
-            <p className="font-mono text-xs tracking-widest text-signal uppercase">{c.project.label}</p>
-            <p className="mt-3 text-lg text-ink/90">{c.project.body}</p>
+            <h3 className="font-display text-xl font-semibold">{c.project.label}</h3>
+            <p className="mt-2 text-lg text-ink/90">{c.project.body}</p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <CtaLink href={whatsappUrl} event="whatsapp_click" location="contact"><WaIcon /> {c.project.cta}</CtaLink>
               {hasBooking && <CtaLink href={bookUrl} event="book_call_click" location="contact" variant="secondary">{site.hero.ctaBook}</CtaLink>}
             </div>
           </div>
           <div className="rounded-3xl border border-line bg-surface p-6 sm:p-8">
-            <p className="font-mono text-xs tracking-widest text-muted uppercase">{c.employer.label}</p>
-            <p className="mt-3 text-lg text-ink/90">{c.employer.body}</p>
+            <h3 className="font-display text-xl font-semibold">{c.employer.label}</h3>
+            <p className="mt-2 text-lg text-ink/90">{c.employer.body}</p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
               <CtaLink href={k.cvUrl} event="cv_download" location="contact" variant="secondary">{c.employer.cta}</CtaLink>
               <a href={mailUrl} onClick={() => track('email_click', { location: 'contact_employer' })} className="font-mono text-sm break-all hover:text-signal">{k.email}</a>

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { site } from '../content/site'
+import { filled, site } from '../content/site'
 import { CtaLink, Heading, Label, Reveal, Section } from '../components/ui'
 
 /* 08 — Experience (matches the CV) */
@@ -17,7 +17,7 @@ export function Experience() {
             </p>
             <p className="text-ink/80">{r.title}</p>
             <p className="font-mono text-sm text-muted">{r.dates}</p>
-            <p className="mt-2 max-w-3xl leading-relaxed text-muted sm:col-span-3">{r.highlight}</p>
+            <p className="mt-2 max-w-3xl leading-relaxed text-muted sm:col-span-3">{filled(r.highlight)}</p>
           </li>
         ))}
       </ol>

@@ -29,7 +29,7 @@ function Card({ c, offset, calm, onPick }: { c: CaseStudy; offset: number; calm:
   const active = offset === 0
   const d = Math.min(Math.abs(offset), 2)
   const num = String(caseStudies.indexOf(c) + 1).padStart(2, '0')
-  const words = c.title.split(' ')
+  const words = c.highlight.split(' ')
 
   return (
     <motion.div
@@ -65,7 +65,7 @@ function Card({ c, offset, calm, onPick }: { c: CaseStudy; offset: number; calm:
             transition={{ duration: 0.8 }}
           />
           <div className="absolute inset-0 bg-gradient-to-t from-bg/80 via-transparent to-transparent" />
-          <p className="absolute top-6 left-6 font-mono text-xs tracking-widest text-ink/70 uppercase">{c.sector} · {c.year}</p>
+          <p className="absolute top-6 left-6 font-mono text-xs tracking-widest text-ink/70 uppercase">{c.cardTag}</p>
           <motion.p
             className="absolute right-4 bottom-0 font-display text-[8rem] leading-none font-semibold tracking-tighter text-ink/10 lg:text-[13rem]"
             animate={calm ? {} : { y: active ? 0 : 60, color: active ? 'rgba(61,220,132,0.28)' : 'rgba(243,244,246,0.08)' }}
@@ -93,8 +93,7 @@ function Card({ c, offset, calm, onPick }: { c: CaseStudy; offset: number; calm:
             animate={calm || active ? { y: 0, opacity: 1 } : { y: 14, opacity: 0.3 }}
             transition={{ delay: active && !calm ? 0.45 : 0, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}>
             <p className="mt-4 leading-relaxed text-muted">{c.summary}</p>
-            <p className="mt-5 flex gap-2 text-sm text-ink/90"><span className="text-signal" aria-hidden="true">✓</span>{c.highlight}</p>
-            <p className="mt-2 text-sm text-muted">{c.platforms}</p>
+            <p className="mt-4 font-mono text-xs text-muted">{c.platforms}</p>
             <span className="mt-auto pt-8 text-sm font-semibold text-ink group-hover:text-signal">{site.work.cta} <Arrow /></span>
           </motion.div>
         </div>
