@@ -238,12 +238,12 @@ export const site = {
     intro: 'Where the ads run, how I use AI and automation, and how every lead is measured.',
     introWithoutAi: 'Where the ads run, how every lead is measured, and how follow-up turns clicks into customers.',
     groups: [
-      { title: 'Advertising', body: 'Where the ads run.', items: ['Google Ads', 'Performance Max', 'Meta (Facebook and Instagram)', 'LinkedIn Ads', 'TikTok Ads', 'Snapchat Ads [CONFIRM]', 'ChatGPT Ads [CONFIRM]', 'Programmatic (DV360)'], also: ['Full-funnel campaigns', 'A/B creative testing', 'Budget and ROI optimisation'] },
+      { title: 'Advertising', body: 'Where the ads run.', items: ['Google Ads', 'Performance Max', 'Meta (Facebook and Instagram)', 'LinkedIn Ads', 'TikTok Ads', 'Snapchat Ads', 'Programmatic (DV360)'], also: ['Full-funnel campaigns', 'A/B creative testing', 'Budget and ROI optimisation'] },
       {
         title: 'AI and automation',
         body: 'AI where it finds better buyers or saves hours. I always name the tool.',
         points: [
-          'AI campaigns: Performance Max and Meta Advantage+, trained on qualified-lead data so they look for real buyers, not cheap clicks. [CONFIRM: Meta Advantage+]',
+          'AI campaigns: Google Performance Max and Meta\'s automated campaigns, trained on qualified-lead data so they look for real buyers, not cheap clicks.',
           'AI lead qualification: a WhatsApp assistant built with [TOOL NEEDED] that asks budget and timeline, then sends qualified leads to the CRM.',
           'AI creative: ad copy and creative variations made with [TOOL NEEDED], then tested against each other.',
           'AI automations: [TOOL NEEDED] workflows that move leads, send follow-ups and update reports with no copy-pasting.',
@@ -307,8 +307,8 @@ export const site = {
       { q: 'What does it cost?', a: 'It depends on how many platforms you need and how big your ad budget is. After a 15-minute call, you get a clear price before anything starts.' },
       { q: 'How much should I spend on ads?', a: "It depends on your business and your area. I've managed budgets from small local campaigns up to AED 150K a month. I'll tell you honestly if your budget is too small for the goal." },
       { q: 'Who owns the ad accounts?', a: 'You do. Everything is set up in your name, and you can remove my access at any time.' },
-      // Hidden until the AI tools are named and Meta Advantage+ is confirmed
-      { q: 'Do you use AI in your campaigns?', a: 'Yes, where it improves results. Performance Max and Meta Advantage+ learn from the qualified-lead data I send them. I also build AI automations with [TOOL NEEDED], for example a WhatsApp assistant that asks budget and timeline before a lead reaches your sales team. Every report shows what the AI did and what it cost.' },
+      // Hidden until the AI tool names are filled in
+      { q: 'Do you use AI in your campaigns?', a: 'Yes, where it improves results. Performance Max and Meta\'s automated campaigns learn from the qualified-lead data I send them. I also build AI automations with [TOOL NEEDED], for example a WhatsApp assistant that asks budget and timeline before a lead reaches your sales team. Every report shows what the AI did and what it cost.' },
       { q: 'How soon will I see results?', a: 'Setup takes the first 1–2 weeks. Most accounts need 4–6 weeks of real data before results are steady.' },
       { q: 'What counts as a qualified lead?', a: 'A lead your sales team accepts as a real buyer. We agree the exact rule at the start, for example budget, timeline and a working phone number, and I report against it every month.' },
     ],

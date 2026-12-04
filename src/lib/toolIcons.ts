@@ -2,7 +2,7 @@
 // Key = tool name exactly as written in site.tools. Unknown names fall back to initials.
 import {
   siGoogleads, siMeta, siLinkedin, siTiktok, siGoogledisplayandvideo360,
-  siGoogleanalytics, siGoogletagmanager, siLooker, siWhatsapp, siWordpress, siZapier,
+  siGoogleanalytics, siGoogletagmanager, siLooker, siSnapchat, siWhatsapp, siWordpress, siZapier,
 } from 'simple-icons'
 
 type Icon = { path: string; hex: string }
@@ -26,6 +26,7 @@ export const toolIcons: Record<string, Icon> = {
 Object.assign(toolIcons, {
   'Meta (Facebook and Instagram)': siMeta,
   'Programmatic (DV360)': siGoogledisplayandvideo360,
+  'Snapchat Ads': siSnapchat,
   'WhatsApp flows': siWhatsapp,
   Zapier: siZapier,
   'Email sequences': toolIcons['Email automation'],

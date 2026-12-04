@@ -117,11 +117,11 @@ export function Tools() {
       </div>
 
       {/* Readable legend: the same tools, grouped */}
-      <div className="mx-auto mt-6 grid max-w-6xl gap-6 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
+      <div className="mx-auto mt-6 grid max-w-6xl gap-6 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-3 lg:px-8">
         {groups.map((g) => (
           <div key={g.title} className="border-t border-line pt-5">
-            <h3 className="flex items-center gap-2 font-display text-lg font-semibold">
-              <span className="h-2.5 w-2.5 rounded-full" style={{ background: g.color }} />{g.title}
+            <h3 className="flex items-start gap-2 font-display text-lg font-semibold">
+              <span className="mt-2.5 h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: g.color }} />{g.title}
             </h3>
             <p className="mt-1 text-sm text-muted">{g.body}</p>
             {g.items.length > 0 && <p className="mt-3 text-sm leading-relaxed text-ink/85">{g.items.join(' · ')}</p>}
