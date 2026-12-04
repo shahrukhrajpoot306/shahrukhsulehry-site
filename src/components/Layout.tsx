@@ -16,8 +16,8 @@ function Header() {
   return (
     <header className="fixed inset-x-0 top-0 z-40 border-b border-line/60 bg-bg/75 backdrop-blur-md">
       <Container className="flex h-16 items-center justify-between gap-4">
-        <Link to="/" className="font-display text-lg font-semibold tracking-tight">
-          ShahRukh Sulehry<span className="text-signal">.</span>
+        <Link to="/" aria-label="ShahRukh Sulehry, home" className="shrink-0">
+          <img src="/brand/wordmark.svg" alt="ShahRukh Sulehry" width={166} height={20} className="h-5 w-auto" />
         </Link>
         <nav aria-label="Main" className="flex items-center gap-6">
           <ul className="hidden items-center gap-6 text-sm text-muted sm:flex">
