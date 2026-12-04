@@ -31,12 +31,12 @@ const page = (title, desc, path, { body = drawn(path), head = '', ogTitle = titl
     .replace('</head>', () => `${head}</head>`)
 
 // Home page: always take title + description from site.ts, so link previews never go stale
-const { site, caseStudies } = await import('../src/content/site.ts')
+const { site, caseStudies, hasGap } = await import('../src/content/site.ts')
 // FAQ data for Google: the same questions and answers as the FAQ section, word for word
 const faq = ld({
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: site.faq.items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  mainEntity: site.faq.items.filter((f) => !hasGap(f.q + f.a)).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 })
 writeFileSync('dist/index.html', page(site.seo.title, site.seo.description, '/', { head: faq, ogTitle: site.seo.ogTitle, ogDesc: site.seo.ogDescription }))
 

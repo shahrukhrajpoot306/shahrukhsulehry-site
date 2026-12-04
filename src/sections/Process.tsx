@@ -1,6 +1,6 @@
 import LogoLoop from '../components/reactbits/LogoLoop'
 import { toolIcons } from '../lib/toolIcons'
-import { site } from '../content/site'
+import { hasGap, site } from '../content/site'
 import { whatsappUrl } from '../lib/links'
 import { CtaLink, Heading, Label, Reveal, Section, WaIcon } from '../components/ui'
 
@@ -54,7 +54,7 @@ export function Deal() {
 }
 
 /* 07 — Tools (React Bits: LogoLoop on an arc, centre item magnified) */
-const GROUP_COLORS = ['#3DDC84', '#5CC8FF', '#FFB547']
+const GROUP_COLORS = ['#3DDC84', '#C792EA', '#5CC8FF', '#FFB547', '#FF7A90']
 
 function ToolPill({ name, color }: { name: string; color: string }) {
   const icon = toolIcons[name]
@@ -74,8 +74,20 @@ function ToolPill({ name, color }: { name: string; color: string }) {
 
 export function Tools() {
   const t = site.tools
-  const logos = t.groups.flatMap((g, gi) =>
-    g.items.map((name) => ({ node: <ToolPill name={name} color={GROUP_COLORS[gi]} />, title: name, ariaLabel: name })),
+  // Hide anything still waiting for confirmation; a group of points with none left is hidden too
+  const groups = t.groups
+    .map((g, gi) => ({
+      ...g,
+      color: GROUP_COLORS[gi],
+      items: ('items' in g ? g.items : []).filter((x) => !hasGap(x)),
+      also: 'also' in g ? g.also : [],
+      points: 'points' in g ? g.points.filter((x) => !hasGap(x)) : null,
+    }))
+    .filter((g) => g.points === null || g.points.length > 0)
+  const showsAi = groups.some((g) => g.points)
+  // The moving loop shows real tools only (the ones with a brand mark)
+  const logos = groups.flatMap((g) =>
+    g.items.filter((name) => toolIcons[name]).map((name) => ({ node: <ToolPill name={name} color={g.color} />, title: name, ariaLabel: name })),
   )
   return (
     <section id="tools" aria-label={t.heading} className="relative overflow-hidden py-20 sm:py-28">
@@ -83,7 +95,7 @@ export function Tools() {
       <div className="mx-auto max-w-3xl px-4 text-center sm:px-6">
         <p className="font-mono text-xs tracking-widest text-signal uppercase">{t.label}</p>
         <h2 className="mt-3 font-display text-4xl font-semibold tracking-tight sm:text-5xl">{t.heading}</h2>
-        <p className="mx-auto mt-4 max-w-xl text-lg text-muted">{t.intro}</p>
+        <p className="mx-auto mt-4 max-w-xl text-lg text-muted">{showsAi ? t.intro : t.introWithoutAi}</p>
       </div>
 
       <div className="mt-8 h-[200px] sm:h-[240px]">
@@ -105,14 +117,20 @@ export function Tools() {
       </div>
 
       {/* Readable legend: the same tools, grouped */}
-      <div className="mx-auto mt-6 grid max-w-6xl gap-6 px-4 sm:grid-cols-3 sm:px-6 lg:px-8">
-        {t.groups.map((g, gi) => (
+      <div className="mx-auto mt-6 grid max-w-6xl gap-6 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
+        {groups.map((g) => (
           <div key={g.title} className="border-t border-line pt-5">
-            <p className="flex items-center gap-2 font-display text-lg font-semibold">
-              <span className="h-2.5 w-2.5 rounded-full" style={{ background: GROUP_COLORS[gi] }} />{g.title}
-            </p>
+            <h3 className="flex items-center gap-2 font-display text-lg font-semibold">
+              <span className="h-2.5 w-2.5 rounded-full" style={{ background: g.color }} />{g.title}
+            </h3>
             <p className="mt-1 text-sm text-muted">{g.body}</p>
-            <p className="mt-3 text-sm leading-relaxed text-ink/85">{g.items.join(' · ')}</p>
+            {g.items.length > 0 && <p className="mt-3 text-sm leading-relaxed text-ink/85">{g.items.join(' · ')}</p>}
+            {g.also.length > 0 && <p className="mt-2 text-sm leading-relaxed text-muted">Also: {g.also.join(' · ')}</p>}
+            {g.points && (
+              <ul className="mt-3 space-y-2 text-sm leading-relaxed text-ink/85">
+                {g.points.map((x) => <li key={x}>{x}</li>)}
+              </ul>
+            )}
           </div>
         ))}
       </div>

@@ -131,7 +131,7 @@ export const site = {
         includes: [
           'Tracking for calls, forms, WhatsApp and sales',
           'Campaigns built around people ready to buy',
-          'Landing page fixes so more visitors get in touch',
+          'Landing pages or a project website built to get enquiries',
           'A live dashboard you can check any time',
         ],
         starts: 'After the audit or a call. Usually live in 1–2 weeks.',
@@ -229,15 +229,29 @@ export const site = {
     ],
   },
 
-  // ---------- 9. Tools ----------
+  // ---------- 9. Skills and tools ----------
+  // Anything marked [CONFIRM ...] or [TOOL NEEDED] stays hidden until it's confirmed or named.
+  // A group whose points are all hidden is hidden too, and the intro falls back to introWithoutAi.
   tools: {
-    label: '10 / Tools',
-    heading: 'Tools I use',
-    intro: 'Where the ads run, how every lead is measured, and how follow-up turns clicks into customers.',
+    label: '10 / Skills and tools',
+    heading: 'What I work with',
+    intro: 'Where the ads run, how I use AI and automation, and how every lead is measured.',
+    introWithoutAi: 'Where the ads run, how every lead is measured, and how follow-up turns clicks into customers.',
     groups: [
-      { title: 'Advertising', body: 'Where the ads run.', items: ['Google Ads', 'Performance Max', 'Meta (Facebook and Instagram)', 'LinkedIn Ads', 'TikTok Ads', 'DV360'] },
-      { title: 'Tracking and reports', body: 'How every lead and sale is measured.', items: ['Google Analytics 4', 'Google Tag Manager', 'Meta Conversions API', 'Looker Studio'] },
-      { title: 'Follow-up and CRM', body: 'Automatic WhatsApp and email messages reply to new leads in minutes. Zapier connects the ads, forms and CRM, so every lead lands in the CRM without copy-pasting.', items: ['WhatsApp automation', 'Email automation', 'Zapier'] },
+      { title: 'Advertising', body: 'Where the ads run.', items: ['Google Ads', 'Performance Max', 'Meta (Facebook and Instagram)', 'LinkedIn Ads', 'TikTok Ads', 'Snapchat Ads [CONFIRM]', 'ChatGPT Ads [CONFIRM]', 'Programmatic (DV360)'], also: ['Full-funnel campaigns', 'A/B creative testing', 'Budget and ROI optimisation'] },
+      {
+        title: 'AI and automation',
+        body: 'AI where it finds better buyers or saves hours. I always name the tool.',
+        points: [
+          'AI campaigns: Performance Max and Meta Advantage+, trained on qualified-lead data so they look for real buyers, not cheap clicks. [CONFIRM: Meta Advantage+]',
+          'AI lead qualification: a WhatsApp assistant built with [TOOL NEEDED] that asks budget and timeline, then sends qualified leads to the CRM.',
+          'AI creative: ad copy and creative variations made with [TOOL NEEDED], then tested against each other.',
+          'AI automations: [TOOL NEEDED] workflows that move leads, send follow-ups and update reports with no copy-pasting.',
+        ],
+      },
+      { title: 'Lead generation and follow-up', body: 'How a click becomes a conversation.', items: ['Landing page CRO', 'WhatsApp flows', 'Email sequences', 'SMS campaigns', 'CRM integrations', 'Zapier'] },
+      { title: 'Tracking and reporting', body: 'How every lead and sale is measured.', items: ['Google Analytics 4', 'Google Tag Manager', 'Meta Conversions API', 'Attribution in GA4', 'Looker Studio live dashboards', 'Weekly reports and KPI reviews'] },
+      { title: 'Websites and landing pages', body: 'Project websites and landing pages for launches. Fast, SEO-ready and tracked from day one.' },
     ],
   },
 
@@ -293,6 +307,8 @@ export const site = {
       { q: 'What does it cost?', a: 'It depends on how many platforms you need and how big your ad budget is. After a 15-minute call, you get a clear price before anything starts.' },
       { q: 'How much should I spend on ads?', a: "It depends on your business and your area. I've managed budgets from small local campaigns up to AED 150K a month. I'll tell you honestly if your budget is too small for the goal." },
       { q: 'Who owns the ad accounts?', a: 'You do. Everything is set up in your name, and you can remove my access at any time.' },
+      // Hidden until the AI tools are named and Meta Advantage+ is confirmed
+      { q: 'Do you use AI in your campaigns?', a: 'Yes, where it improves results. Performance Max and Meta Advantage+ learn from the qualified-lead data I send them. I also build AI automations with [TOOL NEEDED], for example a WhatsApp assistant that asks budget and timeline before a lead reaches your sales team. Every report shows what the AI did and what it cost.' },
       { q: 'How soon will I see results?', a: 'Setup takes the first 1–2 weeks. Most accounts need 4–6 weeks of real data before results are steady.' },
       { q: 'What counts as a qualified lead?', a: 'A lead your sales team accepts as a real buyer. We agree the exact rule at the start, for example budget, timeline and a working phone number, and I report against it every month.' },
     ],
@@ -653,6 +669,9 @@ export const caseStudies: CaseStudy[] = [
     ctaText: "Tell me the date and the audiences. I'll tell you what it takes.",
   },
 ]
+
+/** True while a line still waits for a confirmation, a tool name or a number. Such lines are hidden. */
+export const hasGap = (text: string) => /\[(?:CONFIRM|TOOL NEEDED|NUMBER NEEDED|DETAIL NEEDED|DEFINITION NEEDED)/.test(text)
 
 /** Hides [NUMBER NEEDED: …], [DETAIL NEEDED: …] and [DEFINITION NEEDED: …] until real information is filled in. */
 export const filled = (text: string) => {

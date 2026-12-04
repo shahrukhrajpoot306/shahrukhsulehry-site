@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { filled, site } from '../content/site'
+import { filled, hasGap, site } from '../content/site'
 import { CtaLink, Heading, Label, Reveal, Section } from '../components/ui'
 
 /* 08 — Experience (matches the CV) */
@@ -81,7 +81,7 @@ export function Faq() {
           <Heading>{f.heading}</Heading>
         </div>
         <div className="divide-y divide-line border-y border-line">
-          {f.items.map((it) => (
+          {f.items.filter((it) => !hasGap(it.q + it.a)).map((it) => (
             <details key={it.q} className="group py-5">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-display text-lg font-medium [&::-webkit-details-marker]:hidden">
                 {it.q}
