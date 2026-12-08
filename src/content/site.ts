@@ -123,13 +123,14 @@ export const site = {
   services: {
     label: '02 / Services',
     heading: 'Ways to work with me',
-    intro: 'Start with an audit, launch new campaigns, hand me the monthly running, get a website built, or fix your tracking. The price depends on your platforms and budget. You get a clear quote before anything starts.',
+    intro: 'Start with an audit, launch new campaigns, hand me the monthly running, or get a website built. The price depends on your platforms and budget. You get a clear quote before anything starts.',
     packages: [
       {
         title: 'Ads audit',
         for: "You're spending on ads but can't tell what's working.",
         includes: [
           'A review of your campaigns, ads, audiences, landing pages and budget split',
+          'A full check of your tracking and attribution: is every call, form, WhatsApp message and sale counted, and credited to the right ad?',
           'Where money is being wasted, in plain words',
           'A step-by-step plan to fix it, most important first',
         ],
@@ -142,7 +143,8 @@ export const site = {
         includes: [
           'A campaign plan: platforms, audiences, budget split',
           'Campaigns built around people ready to buy',
-          'Ad copy and creative ready to test',
+          'Copywriting and creative strategy, with ads ready to test',
+          'Tracking and attribution checked end to end, or built from scratch if there is none',
           'Landing pages, with every call, form and WhatsApp counted',
         ],
         starts: 'After the audit or a call. Usually live in 1–2 weeks.',
@@ -170,18 +172,6 @@ export const site = {
         ],
         starts: 'A 15-minute call about what you sell and who buys.',
         ask: 'Hi ShahRukh, I need a website or landing page.',
-      },
-      {
-        title: 'Tracking and attribution',
-        for: "Every platform shows a different number, and you can't tell which ad brought the sale.",
-        includes: [
-          'Every call, form, WhatsApp message and sale tracked',
-          'GA4, Google Tag Manager and Meta Conversions API set up properly',
-          'Leads matched to your CRM, so the ads learn from real buyers',
-          'A live dashboard showing which ad brought each lead',
-        ],
-        starts: 'View-only access to your accounts and website. Usually done in 1–2 weeks.',
-        ask: "Hi ShahRukh, I'd like help with tracking and attribution.",
       },
     ],
     // Small card under the packages
