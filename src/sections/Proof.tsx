@@ -30,6 +30,40 @@ export function Problem() {
   )
 }
 
+/* Why work with me: four short cards in a row (two by two on phones) */
+export function Why() {
+  const w = site.why
+  return (
+    <Section id="why">
+      <Label text={w.label} />
+      <Heading>{w.heading}</Heading>
+      <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+        {w.items.map((it, i) => (
+          <Reveal key={it.title} delay={i * 0.06} className="h-full">
+            <div className="h-full rounded-2xl border border-line bg-surface p-4 sm:p-6">
+              <p className="font-mono text-xs text-signal">0{i + 1}</p>
+              <h3 className="mt-3 font-display text-base font-semibold sm:text-xl">{it.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted sm:text-base">{it.body}</p>
+            </div>
+          </Reveal>
+        ))}
+      </div>
+    </Section>
+  )
+}
+
+/* Small mono tags on a service card */
+function Tags({ tags }: { tags?: readonly string[] }) {
+  if (!tags?.length) return null
+  return (
+    <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Covers">
+      {tags.map((t) => (
+        <li key={t} className="rounded-full border border-line px-2 py-0.5 font-mono text-[10px] tracking-wide text-ink/70 uppercase">{t}</li>
+      ))}
+    </ul>
+  )
+}
+
 /* Icons for the 'What I do' pills in the hero */
 export const ICONS: Record<string, string> = {
   trend: 'M3 17l6-6 4 4 8-8M14 7h7v7',
@@ -58,6 +92,7 @@ export function Services() {
             >
               <p className="font-mono text-xs text-signal">0{i + 1}</p>
               <h3 className="mt-3 font-display text-xl font-semibold text-balance">{pk.title}</h3>
+              <Tags tags={pk.tags} />
               <p className="mt-2 leading-relaxed text-muted">{pk.for}</p>
               <p className="mt-6 font-mono text-[11px] tracking-widest text-muted uppercase">What's included</p>
               <ul className="mt-3 space-y-2">
@@ -87,6 +122,7 @@ export function Services() {
             <div className="min-w-0">
               <p className="font-mono text-xs text-signal">{String(j + 5).padStart(2, '0')}</p>
               <h3 className="mt-2 font-display text-xl font-semibold">{pk.title}</h3>
+              <Tags tags={pk.tags} />
               <p className="mt-2 leading-relaxed text-muted">{pk.for}</p>
               <p className="mt-2 text-sm text-ink/80">{pk.starts}</p>
             </div>
@@ -107,6 +143,7 @@ export function Services() {
           <div className="min-w-0">
             <p className="font-mono text-xs text-signal">{String(s.packages.length + 1).padStart(2, '0')}</p>
             <h3 className="mt-2 font-display text-xl font-semibold">{s.agencies.title}</h3>
+            <Tags tags={s.agencies.tags} />
             <p className="mt-2 leading-relaxed text-muted">{s.agencies.for}</p>
             <p className="mt-1 leading-relaxed text-ink/90">{s.agencies.get}</p>
           </div>

@@ -92,6 +92,13 @@ function Card({ c, offset, calm, onPick }: { c: CaseStudy; offset: number; calm:
             initial={false}
             animate={calm || active ? { y: 0, opacity: 1 } : { y: 14, opacity: 0.3 }}
             transition={{ delay: active && !calm ? 0.45 : 0, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}>
+            {c.metrics && (
+              <ul className="mt-4 flex flex-wrap gap-2" aria-label="Key numbers">
+                {c.metrics.map((m) => (
+                  <li key={m} className="rounded-full border border-signal/30 bg-signal/[0.07] px-3 py-1 font-mono text-xs text-ink/90">{m}</li>
+                ))}
+              </ul>
+            )}
             <p className="mt-4 leading-relaxed text-muted">{c.summary}</p>
             {filled(c.platforms) && <p className="mt-4 font-mono text-xs text-muted">{filled(c.platforms)}</p>}
             <span className="mt-auto pt-8 text-sm font-semibold text-ink group-hover:text-signal">{site.work.cta} <Arrow /></span>

@@ -1,7 +1,7 @@
 import { site } from '../content/site'
 import { useSeo } from '../lib/useSeo'
 import Hero from '../sections/Hero'
-import { Problem, Sectors, Services, Toolkit } from '../sections/Proof'
+import { Problem, Sectors, Services, Toolkit, Why } from '../sections/Proof'
 import { Work } from '../sections/WorkScroll'
 import { Deal, Steps, Tools } from '../sections/Process'
 import { AboutMe, Employers, Experience, Faq, Testimonials } from '../sections/About'
@@ -23,6 +23,7 @@ export default function Home() {
       {mounted ? <Suspense fallback={<div className="h-64" />}><Statement /></Suspense> : <div className="h-64" />}
       <AboutMe />
       <Problem />
+      <Why />
       <Services />
       <Toolkit />
       <Work />

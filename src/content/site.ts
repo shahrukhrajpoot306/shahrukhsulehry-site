@@ -100,10 +100,9 @@ export const site = {
     label: 'About',
     heading: 'About me',
     paragraphs: [
-      "I started in digital marketing in 2019, after a degree in software engineering. I run the whole job: the strategy, the campaigns, the creative tests, the landing pages, and a full website if you don't have one.",
-      'At MGI Prime, the leads looked fine on paper. About 1 in 200 was a real buyer. Two months after I changed what the ads were asked to find, 25–35% were.',
-      "I've done the same work for online stores, service companies, an export manufacturer and a global event. I've built a marketing function from scratch, led a team of 4, and reported to a Chairman and VP.",
-      "If your budget is too small for the goal, I'll tell you.",
+      "I'm a performance marketer based in Dubai. Since 2019 I've planned and run paid ads for real estate, online stores, service companies, an export manufacturer and agencies.",
+      "I do the whole job myself: the strategy, the media buying, the ad creative, the landing pages, and the website if you don't have one. I've managed budgets up to AED 150K a month, built a marketing team from zero, and reported to a Chairman and VP.",
+      "I judge my work on one thing: did it bring in people who buy. If your budget is too small for the goal, I'll tell you before you spend it.",
     ],
   },
 
@@ -119,6 +118,18 @@ export const site = {
     closing: "Most of the time it's not your market. It's how the ads are set up. That's the first thing I fix.",
   },
 
+  // ---------- 3b. Why work with me (between The problem and Services) ----------
+  why: {
+    label: 'Why work with me',
+    heading: 'One person, start to finish',
+    items: [
+      { title: 'Strategy and execution, one person.', body: 'The person who plans your campaigns is the person who runs them. Nothing gets lost in a hand-off.' },
+      { title: 'Direct access.', body: 'You message me on WhatsApp, not an account manager. You get an answer the same day.' },
+      { title: 'Straight answers.', body: 'If your budget is too small for the goal, I tell you before you spend it.' },
+      { title: 'Websites included.', body: "No website, or one that doesn't bring enquiries? I build it, so your ads have somewhere good to send people." },
+    ],
+  },
+
   // ---------- 4. Services: three ways to work together ----------
   services: {
     label: '02 / Services',
@@ -127,6 +138,7 @@ export const site = {
     packages: [
       {
         title: 'Ads audit',
+        tags: ['Campaign review', 'Audience check', 'Budget split', 'Fix list'],
         for: "You're spending on ads but can't tell what's working.",
         includes: [
           'A review of your campaigns, ads, audiences, landing pages and budget split',
@@ -139,6 +151,7 @@ export const site = {
       },
       {
         title: 'Campaign launch',
+        tags: ['Campaign strategy', 'Audience research', 'Ad creative', 'Landing pages'],
         for: 'You want ads built properly from day one.',
         includes: [
           'A campaign plan: platforms, audiences, budget split',
@@ -152,6 +165,7 @@ export const site = {
       },
       {
         title: 'Monthly management',
+        tags: ['Budget changes', 'Creative testing', 'Weekly updates', 'Monthly report'],
         for: 'You want someone to run and improve your ads every week.',
         includes: [
           'Weekly changes to budgets, keywords and audiences',
@@ -164,6 +178,7 @@ export const site = {
       },
       {
         title: 'Websites and landing pages',
+        tags: ['Business websites', 'Project sites', 'Landing pages', 'Mobile-first'],
         for: "You don't have a website, or yours doesn't turn visitors into enquiries.",
         includes: [
           'A business website or project site, built to get enquiries',
@@ -177,6 +192,7 @@ export const site = {
     // Small card under the packages
     agencies: {
       title: 'For agencies',
+      tags: ['White-label', 'Google', 'Meta', 'TikTok'],
       for: 'You need extra paid media hands on client accounts.',
       get: 'Google, Meta, TikTok, LinkedIn and Snapchat campaigns planned, run and reported under your brand.',
       ask: "Hi ShahRukh, I run an agency and I'd like help with paid media on client accounts.",
@@ -195,7 +211,7 @@ export const site = {
       { title: 'Strategy', body: "Which platforms, which audiences, how the budget splits, and what a good result looks like before a dirham is spent.", tech: 'Market and competitor review · Budget plan · Measurement setup' },
       { title: 'Structure', body: "Campaigns are organised around people ready to buy, with the right searches and audiences, so budget isn't wasted.", tech: 'Google Search · Performance Max · DV360 · Meta · LinkedIn · TikTok' },
       { title: 'Creative and follow-up', body: 'Clear ads and landing pages, tested against each other. Automatic WhatsApp replies, so new leads hear back in minutes.', tech: 'Ad and landing page tests · WhatsApp and email automation · Zapier' },
-      { title: 'Optimisation', body: "After launch, I check results every week. Budget moves to what brings qualified leads, weak ads and searches are cut, and new creative is tested against the winners.", tech: 'Budget and bid changes · Audience and keyword pruning · A/B creative and landing page tests' },
+      { title: 'Optimisation', body: "Every week I move budget to what brings buyers, cut what doesn't, and test new ads, audiences and keywords. Campaigns get better month after month, not just at launch.", tech: 'Budget and bid changes · A/B tests · Search terms and audience reviews' },
       { title: 'Reporting', body: 'Live dashboards that show what each lead cost and how many were qualified. Built for owners and directors.', tech: 'Looker Studio · reported to Chairman and VP level' },
     ],
     first30: {
@@ -203,7 +219,7 @@ export const site = {
       items: [
         { when: 'Week 1', what: 'Access and audit. I review your campaigns, ads and website, and share what I found.' },
         { when: 'Week 2', what: 'Plan agreed. Platforms, audiences, budget and landing pages set, with every lead counted.' },
-        { when: 'Weeks 3–4', what: 'Campaigns rebuilt around serious buyers, with the first ad tests live.' },
+        { when: 'Weeks 3–4', what: 'Campaigns rebuilt around serious buyers, with the first ad tests live. Weekly optimisation starts.' },
         { when: 'Day 30', what: 'Your first report. What each lead cost, how many were qualified, and the plan for month two.' },
       ],
     },
@@ -450,6 +466,7 @@ export type CaseStudy = {
   cta: string
   ctaText: string
   moreLink?: { label: string; href: string }
+  metrics?: string[] // three short numbers shown on the Work card
   hidden?: boolean // true = page still works, but it's left off the Work cards, 'More work' and the sitemap
 }
 
@@ -457,6 +474,7 @@ export const caseStudies: CaseStudy[] = [
   {
     // His own full-time role, so the company is named.
     slug: 'mgi-prime-lead-quality',
+    metrics: ['Under 1% → 25–35% qualified leads', 'AED 2,500 → 600–900 per qualified lead', '2 months'],
     client: 'MGI Prime Real Estate',
     cardTag: 'Real estate · 2025–2026 · Full-time role',
     title: 'Qualified leads from under 1% to 25⁠–⁠35% in 2 months', // ⁠ keeps 25–35% on one line
@@ -526,6 +544,7 @@ export const caseStudies: CaseStudy[] = [
   {
     // Freelance client.
     slug: 'bevita-ecommerce-roas',
+    metrics: ['ROAS 2.3 → 6.1', 'About PKR 200K a month', 'Under 3 months'],
     client: 'BeVita.Pk',
     cardTag: 'E-commerce · 2023–2024 · Freelance',
     title: 'Return on ad spend from 2.3 to 6.1 in under 3 months',
@@ -594,6 +613,7 @@ export const caseStudies: CaseStudy[] = [
   {
     // Client name kept private.
     slug: 'home-maintenance-google-ads',
+    metrics: ['AED 178 → 144 per lead', '40% more qualified leads', 'About 1 month'],
     client: 'Home maintenance company',
     cardTag: 'Home services · 2023–2024 · Freelance',
     title: '19% lower cost per lead and 40% more qualified leads in about a month',
@@ -662,6 +682,7 @@ export const caseStudies: CaseStudy[] = [
   {
     // His own full-time role, so the company is named. Vincitore can be named (approved 4 Dec).
     slug: 'qemat-digital-function',
+    metrics: ['+38% website traffic', '0 → 9,000 followers', 'Team of 4'],
     client: 'Qemat Al Ebdaa Real Estate',
     cardTag: 'Real estate · 2023–2025 · Full-time role',
     title: "Built a brokerage's marketing from zero: traffic up 38% in 4 months",
