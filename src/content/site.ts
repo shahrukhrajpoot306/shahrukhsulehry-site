@@ -71,7 +71,7 @@ export const site = {
   hero: {
     eyebrow: 'Senior Performance Marketing Specialist · Based in Dubai',
     headline: 'Performance marketing for businesses that need real leads.',
-    sub: "I've run Google, Meta, LinkedIn, TikTok and Snapchat ads since 2019, on budgets up to AED 150K a month. I build the tracking and landing pages myself.",
+    sub: "Since 2019 I've planned and run Google, Meta, LinkedIn, TikTok and Snapchat campaigns on budgets up to AED 150K a month. Strategy, ads, creative, landing pages and websites, start to finish.",
     ctaWhatsapp: 'WhatsApp me',
     ctaBook: 'Book a 15-min call',
     ctaCv: 'View my CV (PDF)',
@@ -100,7 +100,7 @@ export const site = {
     label: 'About',
     heading: 'About me',
     paragraphs: [
-      'I started in digital marketing in 2019, after a degree in software engineering. That mix still shapes how I work: I run the ads, and I build the tracking and landing pages behind them myself.',
+      "I started in digital marketing in 2019, after a degree in software engineering. I run the whole job: the strategy, the campaigns, the creative tests, the landing pages, and a full website if you don't have one.",
       'At MGI Prime, the leads looked fine on paper. About 1 in 200 was a real buyer. Two months after I changed what the ads were asked to find, 25–35% were.',
       "I've done the same work for online stores, service companies, an export manufacturer and a global event. I've built a marketing function from scratch, led a team of 4, and reported to a Chairman and VP.",
       "If your budget is too small for the goal, I'll tell you.",
@@ -122,31 +122,31 @@ export const site = {
   // ---------- 4. Services: three ways to work together ----------
   services: {
     label: '02 / Services',
-    heading: 'Three ways to work with me',
-    intro: 'Start with an audit, get a full setup, or hand me the monthly running. The price depends on your platforms and budget. You get a clear quote before anything starts.',
+    heading: 'Ways to work with me',
+    intro: 'Start with an audit, launch new campaigns, hand me the monthly running, or get a website built. The price depends on your platforms and budget. You get a clear quote before anything starts.',
     packages: [
       {
-        title: 'Ads and tracking audit',
+        title: 'Ads audit',
         for: "You're spending on ads but can't tell what's working.",
         includes: [
-          'A review of your ad accounts, website and tracking',
+          'A review of your campaigns, ads, audiences, landing pages and budget split',
           'Where money is being wasted, in plain words',
           'A step-by-step plan to fix it, most important first',
         ],
         starts: 'A 15-minute call, then view-only access to your accounts.',
-        ask: "Hi ShahRukh, I'd like an audit of my ads and tracking.",
+        ask: "Hi ShahRukh, I'd like an audit of my ads.",
       },
       {
-        title: 'Setup: tracking and campaigns',
+        title: 'Campaign launch',
         for: 'You want ads built properly from day one.',
         includes: [
-          'Tracking for calls, forms, WhatsApp and sales',
+          'A campaign plan: platforms, audiences, budget split',
           'Campaigns built around people ready to buy',
-          'Landing pages or a project website built to get enquiries',
-          'A live dashboard you can check any time',
+          'Ad copy and creative ready to test',
+          'Landing pages, with every call, form and WhatsApp counted',
         ],
         starts: 'After the audit or a call. Usually live in 1–2 weeks.',
-        ask: "Hi ShahRukh, I'd like help setting up my tracking and campaigns.",
+        ask: "Hi ShahRukh, I'd like help launching new campaigns.",
       },
       {
         title: 'Monthly management',
@@ -157,16 +157,27 @@ export const site = {
           'A simple monthly report: leads, qualified leads and the cost of each',
           'Direct WhatsApp access to me',
         ],
-        starts: 'Once tracking is in place, so every dirham is measured.',
+        starts: 'After a launch or an audit. Usually month to month.',
         ask: "Hi ShahRukh, I'd like to talk about monthly management of my ads.",
       },
+      {
+        title: 'Websites and landing pages',
+        for: "You don't have a website, or yours doesn't turn visitors into enquiries.",
+        includes: [
+          'A business website or project site, built to get enquiries',
+          'Landing pages for each campaign or project',
+          'Fast on phones and ready for search',
+        ],
+        starts: 'A 15-minute call about what you sell and who buys.',
+        ask: 'Hi ShahRukh, I need a website or landing page.',
+      },
     ],
-    // Small fourth card under the three packages
+    // Small fifth card under the packages
     agencies: {
       title: 'For agencies',
-      for: 'You need paid media and tracking help on client accounts.',
-      get: 'Google, Meta, TikTok, LinkedIn and Snapchat campaigns run under your brand, with tracking set up properly.',
-      ask: "Hi ShahRukh, I run an agency and I'd like help with paid media and tracking on client accounts.",
+      for: 'You need extra paid media hands on client accounts.',
+      get: 'Google, Meta, TikTok, LinkedIn and Snapchat campaigns planned, run and reported under your brand.',
+      ask: "Hi ShahRukh, I run an agency and I'd like help with paid media on client accounts.",
     },
     askCta: 'Ask about this',
     helpCard: { title: 'Not sure what you need?', body: "Tell me about your business and I'll suggest where to start.", cta: 'Ask me on WhatsApp' },
@@ -176,10 +187,10 @@ export const site = {
   toolkit: {
     label: '03 / How I work',
     heading: 'How I work',
-    intro: 'The same five steps on every account. I studied software engineering, so I build the tracking myself as well as the ads.',
+    intro: 'The same five steps on every account, from plan to report.',
     items: [
-      { title: 'Audit', body: 'I check your ad accounts, website and tracking first, to see where money is being lost.', tech: 'Ad account, GA4 and website review' },
-      { title: 'Tracking', body: 'Every call, form, WhatsApp message and sale is measured. It still works when iPhones block tracking.', tech: 'Meta Conversions API · Google Tag Manager · GA4' },
+      { title: 'Audit', body: 'I check your campaigns, ads, landing pages and budget split first, to see where money is being lost.', tech: 'Ad account, GA4 and website review' },
+      { title: 'Strategy', body: "Which platforms, which audiences, how the budget splits, and what a good result looks like before a dirham is spent.", tech: 'Market and competitor review · Budget plan · Measurement setup' },
       { title: 'Structure', body: "Campaigns are organised around people ready to buy, with the right searches and audiences, so budget isn't wasted.", tech: 'Google Search · Performance Max · DV360 · Meta · LinkedIn · TikTok' },
       { title: 'Creative and follow-up', body: 'Clear ads and landing pages, tested against each other. Automatic WhatsApp replies, so new leads hear back in minutes.', tech: 'Ad and landing page tests · WhatsApp and email automation · Zapier' },
       { title: 'Reporting', body: 'Live dashboards that show what each lead cost and how many were qualified. Built for owners and directors.', tech: 'Looker Studio · reported to Chairman and VP level' },
@@ -187,8 +198,8 @@ export const site = {
     first30: {
       heading: 'My first 30 days on your account',
       items: [
-        { when: 'Week 1', what: 'Access and audit. I review your accounts, website and tracking, and share what I found.' },
-        { when: 'Week 2', what: 'Tracking fixed. Every lead and sale is measured before any budget goes up.' },
+        { when: 'Week 1', what: 'Access and audit. I review your campaigns, ads and website, and share what I found.' },
+        { when: 'Week 2', what: 'Plan agreed. Platforms, audiences, budget and landing pages set, with every lead counted.' },
         { when: 'Weeks 3–4', what: 'Campaigns rebuilt around serious buyers, with the first ad tests live.' },
         { when: 'Day 30', what: 'Your first report. What each lead cost, how many were qualified, and the plan for month two.' },
       ],
@@ -215,7 +226,7 @@ export const site = {
     // link = a case study slug, a page path like '/real-estate', or 'whatsapp'. Leave '' for no link.
     items: [
       { title: 'Service businesses', body: 'Renovation, maintenance, clinics, business setup and other services. Cost per lead from AED 178 to about AED 144 for a home maintenance company.', link: 'home-maintenance-google-ads' },
-      { title: 'Marketing agencies', body: 'Paid media and tracking for your client accounts, run under your brand.', link: 'whatsapp', ask: "Hi ShahRukh, I run an agency and I'd like help with paid media and tracking on client accounts." },
+      { title: 'Marketing agencies', body: 'Paid media for your client accounts, planned, run and reported under your brand.', link: 'whatsapp', ask: "Hi ShahRukh, I run an agency and I'd like help with paid media on client accounts." },
       { title: 'Online stores', body: "E-commerce brands that want more sales. An online store's return on ad spend went from 2.3 to 6.1.", link: 'bevita-ecommerce-roas' },
       { title: 'Real estate', body: 'My deepest experience. At MGI Prime, qualified leads went from under 1% to 25–35%, and cost per qualified lead from about AED 2,500 to AED 600–900.', link: '/real-estate' },
       { title: 'Events and launches', body: 'Sign-ups across several platforms, including a global event campaign for a major international summit.', link: '' },
@@ -255,8 +266,8 @@ export const site = {
   tools: {
     label: '10 / Skills and tools',
     heading: 'What I work with',
-    intro: 'Where the ads run, how I use AI and automation, and how every lead is measured.',
-    introWithoutAi: 'Where the ads run, how every lead is measured, and how follow-up turns clicks into customers.',
+    intro: 'Where the ads run, how I build the pages they send people to, and how I report results.',
+    introWithoutAi: 'Where the ads run, how I build the pages they send people to, and how I report results.',
     groups: [
       { title: 'Advertising', body: 'Where the ads run.', items: ['Google Ads', 'Performance Max', 'Meta (Facebook and Instagram)', 'LinkedIn Ads', 'TikTok Ads', 'Snapchat Ads', 'Programmatic (DV360)'], also: ['Full-funnel campaigns', 'A/B creative testing', 'Budget and ROI optimisation'] },
       {
@@ -271,7 +282,7 @@ export const site = {
       },
       { title: 'Lead generation and follow-up', body: 'How a click becomes a conversation.', items: ['Landing page CRO', 'WhatsApp flows', 'Email sequences', 'SMS campaigns', 'CRM integrations', 'Zapier'] },
       { title: 'Tracking and reporting', body: 'How every lead and sale is measured.', items: ['Google Analytics 4', 'Google Tag Manager', 'Meta Conversions API', 'Attribution in GA4', 'Looker Studio live dashboards', 'Weekly reports and KPI reviews'] },
-      { title: 'Websites and landing pages', body: 'Project websites and landing pages for launches. Fast, SEO-ready and tracked from day one.' },
+      { title: 'Websites and landing pages', body: "Business websites, project sites and landing pages, for clients who don't have one or whose site doesn't convert. Fast on phones and SEO-ready." },
     ],
   },
 
@@ -281,7 +292,7 @@ export const site = {
     label: '05 / Experience',
     heading: 'Experience',
     roles: [
-      { company: 'A Bunch of Creatives FZE', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'Jun 2026 – Present', highlight: 'I run paid campaigns for several business units and clients: real estate, a creative studio, a global event and a consumer brand. I manage AED 100–150K a month in ad spend across these accounts, with tracking set up on every one.' },
+      { company: 'A Bunch of Creatives FZE', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'Jun 2026 – Present', highlight: 'I run paid campaigns for several business units and clients: real estate, a creative studio, a global event and a consumer brand. I manage AED 100–150K a month in ad spend across these accounts, from planning to reporting.' },
       { company: 'MGI Prime Real Estate', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'May 2025 – Mar 2026', highlight: 'Took qualified leads from under 1% to a steady 25–35%. Managed AED 70–100K a month across Google, Meta, DV360 and LinkedIn. Built Looker Studio dashboards for the Chairman and VP.' },
       { company: 'Qemat Al Ebdaa Real Estate', place: 'Dubai', title: 'Digital Marketing Manager', dates: 'Mar 2023 – May 2025', highlight: 'Built the digital marketing function from zero. Reached Top 5 broker status with Vincitore. Held a 20–30% qualified lead rate and grew website traffic 38% in 4 months.' },
       { company: 'Fighter Group of Companies', place: 'Sialkot', title: 'Digital Marketing Manager, B2B', dates: 'Feb 2022 – Mar 2023', highlight: 'Found wholesale buyers in the UK, Canada and Europe for an export manufacturer, through Google Ads, LinkedIn and email.' },
@@ -307,7 +318,7 @@ export const site = {
     points: [
       { title: "Budgets I've owned", body: 'AED 70–100K a month at MGI Prime. AED 100–150K a month now, across several accounts.' },
       { title: 'Leading and reporting', body: 'Led a team of 4 at Qemat Al Ebdaa. Built Looker Studio dashboards for a Chairman and VP, showing cost per lead and qualified leads.' },
-      { title: 'Tracking I build myself', body: "GA4, Google Tag Manager and Meta Conversions API. I studied software engineering, so I don't wait on a developer to measure a lead." },
+      { title: 'The whole job, not one part', body: 'Strategy, media buying, creative testing, landing pages and websites. I can run a channel or the whole paid mix.' },
       { title: 'Used to working remotely', body: "I've run campaigns for clients and buyers in several countries without being in the same room. Shared dashboards and weekly reports mean you see the numbers without a meeting." },
     ],
     details: 'Based in Dubai, UAE resident',
@@ -371,7 +382,7 @@ export const site = {
     cta: 'Talk about your next launch',
     whatsappMessage: "Hi ShahRukh, I'd like to talk about a real estate launch.",
     pitchHeading: 'Fewer leads. Better leads.',
-    pitch: "Most property campaigns get plenty of leads. Few of them buy, and sales teams spend the day calling numbers that never pick up. I fix that in four places: what the ads are asked to find, the tracking that tells them who's real, the lead form, and how fast a new lead hears back.",
+    pitch: "Most property campaigns get plenty of leads. Few of them buy, and sales teams spend the day calling numbers that never pick up. I fix that with the right campaign goal, sharper creative, a lead form that filters, and fast follow-up.",
     caseSlug: 'mgi-prime-lead-quality',
     featured: {
       tag: 'Case study · Real estate · 2025–2026',
@@ -506,7 +517,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     learned: 'The fix was not more budget. It was changing what the ads were asked to find, and giving them a signal that separates a serious buyer from a form fill. I start every account by checking those two things.',
     cta: 'Getting leads that never buy?',
-    ctaText: "I'll check your campaign goal and tracking first. It takes a 15-minute call.",
+    ctaText: "I'll start with your campaign goal and your lead form. It takes a 15-minute call.",
     moreLink: { label: 'More real estate work', href: '/real-estate' },
   },
   {
@@ -642,7 +653,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     learned: 'Once every lead was measured, the numbers could be trusted. Then cutting the wrong searches lowered the cost of each lead and raised the quality.',
     cta: 'Is your Google Ads budget going to the wrong searches?',
-    ctaText: "I'll check your keywords and tracking in a 15-minute call.",
+    ctaText: "I'll look at your keywords and landing page in a 15-minute call.",
     moreLink: { label: 'Ads and tracking audit', href: '/#services' },
   },
   {

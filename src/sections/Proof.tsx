@@ -41,7 +41,7 @@ export const ICONS: Record<string, string> = {
   target: 'M12 3a9 9 0 110 18 9 9 0 010-18zM12 7a5 5 0 110 10 5 5 0 010-10zM12 11a1 1 0 110 2 1 1 0 010-2z',
 }
 
-/* 02 — Services: three packages plus a small agencies card (React Bits: SpotlightCard) */
+/* 02 — Services: the packages plus a small agencies card (React Bits: SpotlightCard) */
 export function Services() {
   const s = site.services
   return (
@@ -49,7 +49,7 @@ export function Services() {
       <Label text={s.label} />
       <Heading>{s.heading}</Heading>
       <p className="mt-5 max-w-2xl text-lg text-muted">{s.intro}</p>
-      <div className="mt-10 grid gap-4 lg:grid-cols-3">
+      <div className="mt-10 grid gap-4 md:grid-cols-2">
         {s.packages.map((pk, i) => (
           <Reveal key={pk.title} delay={i * 0.06} className="h-full">
             <SpotlightCard
@@ -83,7 +83,7 @@ export function Services() {
       <Reveal>
         <div className="mt-4 grid gap-2 rounded-2xl border border-line bg-surface p-6 sm:grid-cols-[1fr_auto] sm:items-center sm:gap-x-8 sm:p-8">
           <div className="min-w-0">
-            <p className="font-mono text-xs text-signal">04</p>
+            <p className="font-mono text-xs text-signal">{String(s.packages.length + 1).padStart(2, '0')}</p>
             <h3 className="mt-2 font-display text-xl font-semibold">{s.agencies.title}</h3>
             <p className="mt-2 leading-relaxed text-muted">{s.agencies.for}</p>
             <p className="mt-1 leading-relaxed text-ink/90">{s.agencies.get}</p>
