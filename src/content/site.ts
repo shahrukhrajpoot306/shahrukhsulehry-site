@@ -69,10 +69,9 @@ export const site = {
 
   // ---------- 1. Hero ----------
   hero: {
-    eyebrow: 'Senior Performance Marketing Specialist · Dubai',
-    availability: 'Open to freelance projects and full-time roles, in Dubai or remote.',
-    headline: 'Performance marketing for Dubai businesses that need real leads.',
-    sub: "I'm ShahRukh, a performance marketer in Dubai. Since 2019 I've run Google, Meta, LinkedIn and TikTok ads for real estate, e‑commerce and service businesses, on budgets up to AED 150K a month. I build the tracking myself, so you can see which ad brought each lead and sale.",
+    eyebrow: 'Senior Performance Marketing Specialist · Based in Dubai',
+    headline: 'Performance marketing for businesses that need real leads.',
+    sub: "I've run Google, Meta, LinkedIn, TikTok and Snapchat ads since 2019, on budgets up to AED 150K a month. I build the tracking and landing pages myself.",
     ctaWhatsapp: 'WhatsApp me',
     ctaBook: 'Book a 15-min call',
     ctaCv: 'View my CV (PDF)',
@@ -94,6 +93,18 @@ export const site = {
   // ---------- 2b. Big statement (words light up as you scroll) ----------
   statement: {
     text: "Most businesses don't need more clicks. They need more of the right people getting in touch. That's what I set up, measure and grow.",
+  },
+
+  // ---------- 2c. About ----------
+  about: {
+    label: 'About',
+    heading: 'About me',
+    paragraphs: [
+      'I started in digital marketing in 2019, after a degree in software engineering. That mix still shapes how I work: I run the ads, and I build the tracking and landing pages behind them myself.',
+      'At MGI Prime, the leads looked fine on paper. About 1 in 200 was a real buyer. Two months after I changed what the ads were asked to find, 25–35% were.',
+      "I've done the same work for online stores, service companies, an export manufacturer and a global event. I've built a marketing function from scratch, led a team of 4, and reported to a Chairman and VP.",
+      "If your budget is too small for the goal, I'll tell you.",
+    ],
   },
 
   // ---------- 3. The problem ----------
@@ -150,6 +161,13 @@ export const site = {
         ask: "Hi ShahRukh, I'd like to talk about monthly management of my ads.",
       },
     ],
+    // Small fourth card under the three packages
+    agencies: {
+      title: 'For agencies',
+      for: 'You need paid media and tracking help on client accounts.',
+      get: 'Google, Meta, TikTok, LinkedIn and Snapchat campaigns run under your brand, with tracking set up properly.',
+      ask: "Hi ShahRukh, I run an agency and I'd like help with paid media and tracking on client accounts.",
+    },
     askCta: 'Ask about this',
     helpCard: { title: 'Not sure what you need?', body: "Tell me about your business and I'll suggest where to start.", cta: 'Ask me on WhatsApp' },
   },
@@ -193,17 +211,19 @@ export const site = {
   sectors: {
     label: '07 / Who I help',
     heading: 'Businesses I work with',
-    intro: 'Businesses that need leads or sales they can measure. Each card links to real work in that sector.',
-    // link = a case study slug, or a page path like '/real-estate'. Leave '' for no link.
+    intro: 'Businesses that spend on ads and need to know what each lead costs. Each card links to real work.',
+    // link = a case study slug, a page path like '/real-estate', or 'whatsapp'. Leave '' for no link.
     items: [
-      { title: 'Real estate', body: 'Brokers and developers. At MGI Prime I took qualified leads from under 1% to 25–35%. At Qemat Al Ebdaa I helped reach Top 5 broker status with Vincitore.', link: '/real-estate' },
-      { title: 'Online stores', body: 'E-commerce brands that want more sales. BeVita.Pk went from 2.3 to 6.1 return on ad spend.', link: 'bevita-ecommerce-roas' },
-      { title: 'Service businesses', body: 'Renovation, maintenance and other local services. 19% lower cost per lead for a home maintenance company.', link: 'home-maintenance-google-ads' },
-      { title: 'Events and launches', body: 'Conferences and launches that need sign-ups across several platforms, including a major international summit.', link: 'global-summit-campaign' },
-      { title: 'B2B and export', body: 'Manufacturers and suppliers looking for wholesale buyers in the UK, Canada and Europe.', link: '' },
+      { title: 'Service businesses', body: 'Renovation, maintenance, clinics, business setup and other services. Cost per lead from AED 178 to about AED 144 for a home maintenance company.', link: 'home-maintenance-google-ads' },
+      { title: 'Marketing agencies', body: 'Paid media and tracking for your client accounts, run under your brand.', link: 'whatsapp', ask: "Hi ShahRukh, I run an agency and I'd like help with paid media and tracking on client accounts." },
+      { title: 'Online stores', body: "E-commerce brands that want more sales. An online store's return on ad spend went from 2.3 to 6.1.", link: 'bevita-ecommerce-roas' },
+      { title: 'Real estate', body: 'My deepest experience. At MGI Prime, qualified leads went from under 1% to 25–35%, and cost per qualified lead from about AED 2,500 to AED 600–900.', link: '/real-estate' },
+      { title: 'Events and launches', body: 'Sign-ups across several platforms, including a global event campaign for a major international summit.', link: '' },
+      { title: 'B2B and export', body: 'Manufacturers and suppliers looking for wholesale buyers abroad.', link: '' },
     ],
     otherCard: { title: 'Something else?', body: "Tell me what you sell and I'll say honestly whether I can help.", cta: 'Ask me on WhatsApp' },
     linkCta: 'See the work',
+    whatsappCta: 'Ask me on WhatsApp',
   },
 
   // ---------- 7. How we start ----------
@@ -241,7 +261,7 @@ export const site = {
       { title: 'Advertising', body: 'Where the ads run.', items: ['Google Ads', 'Performance Max', 'Meta (Facebook and Instagram)', 'LinkedIn Ads', 'TikTok Ads', 'Snapchat Ads', 'Programmatic (DV360)'], also: ['Full-funnel campaigns', 'A/B creative testing', 'Budget and ROI optimisation'] },
       {
         title: 'AI and automation',
-        body: 'AI where it finds better buyers or saves hours. I always name the tool.',
+        body: 'AI where it finds better buyers or saves hours.',
         points: [
           'AI campaigns: Google Performance Max and Meta\'s automated campaigns, trained on qualified-lead data so they look for real buyers, not cheap clicks.',
           'AI lead qualification: a WhatsApp assistant built with [TOOL NEEDED] that asks budget and timeline, then sends qualified leads to the CRM.',
@@ -279,6 +299,21 @@ export const site = {
     cvLink: 'View my CV (PDF)',
   },
 
+  // ---------- 10b. For employers (after Experience) ----------
+  employers: {
+    label: 'At a glance',
+    heading: 'What I bring to a team',
+    intro: 'The short version, for hiring managers.',
+    points: [
+      { title: "Budgets I've owned", body: 'AED 70–100K a month at MGI Prime. AED 100–150K a month now, across several accounts.' },
+      { title: 'Leading and reporting', body: 'Led a team of 4 at Qemat Al Ebdaa. Built Looker Studio dashboards for a Chairman and VP, showing cost per lead and qualified leads.' },
+      { title: 'Tracking I build myself', body: "GA4, Google Tag Manager and Meta Conversions API. I studied software engineering, so I don't wait on a developer to measure a lead." },
+      { title: 'Used to working remotely', body: "I've run campaigns for clients and buyers in several countries without being in the same room. Shared dashboards and weekly reports mean you see the numbers without a meeting." },
+    ],
+    details: 'Based in Dubai, UAE resident',
+    cta: 'View my CV (PDF)',
+  },
+
   // ---------- 11. Testimonials ----------
   // The clients' own words. Don't edit the quotes.
   testimonials: {
@@ -302,7 +337,7 @@ export const site = {
     heading: 'Questions people ask first',
     items: [
       { q: 'Do you take on projects?', a: 'Yes. I take on a small number of freelance and consulting projects. Message me with what you have in mind.' },
-      { q: 'Are you open to a full-time role?', a: 'Yes, in Dubai or remote. My CV is one click away, and email is best for anything formal.' },
+      { q: 'Can you work remotely?', a: "Yes. I've run campaigns for clients and buyers in several countries. I work in shared dashboards and weekly reports, so you always see the numbers without a meeting." },
       { q: 'Do you work with smaller businesses?', a: "Yes, if the budget fits the goal. I'll tell you honestly what makes sense before you spend anything." },
       { q: 'What does it cost?', a: 'It depends on how many platforms you need and how big your ad budget is. After a 15-minute call, you get a clear price before anything starts.' },
       { q: 'How much should I spend on ads?', a: "It depends on your business and your area. I've managed budgets from small local campaigns up to AED 150K a month. I'll tell you honestly if your budget is too small for the goal." },
@@ -321,22 +356,22 @@ export const site = {
     body: 'Pick the option that fits. I reply within one working day.',
     formHeading: 'Or send a message',
     project: { label: 'Have a project?', body: "Tell me what you sell and where you're stuck.", cta: 'WhatsApp me' },
-    employer: { label: 'Hiring?', body: 'My CV, and email for anything formal.', cta: 'View my CV (PDF)' },
+    employer: { label: 'Hiring?', body: 'My CV, and email for anything formal. I reply within one working day.', cta: 'View my CV (PDF)' },
   },
 
   // ---------- Real estate page (/real-estate), for brokerages and developers ----------
   realEstate: {
     seoTitle: 'Real Estate Performance Marketing Dubai | ShahRukh Sulehry',
-    seoDescription: 'Google and Meta ads for Dubai brokerages and developers. Qualified leads from under 1% to 25–35% at MGI Prime, with tracking and fast WhatsApp follow-up.',
-    ogTitle: 'Real estate marketing for Dubai brokerages and developers',
+    seoDescription: 'Google and Meta ads for property developers and launches. Qualified leads from under 1% to 25–35% at MGI Prime, with tracking and fast WhatsApp follow-up.',
+    ogTitle: 'Real estate marketing for developers and launches',
     ogDescription: 'Fewer leads. Better leads. Qualified leads from under 1% to 25–35% at a Dubai brokerage.',
-    label: 'Real estate · Dubai',
-    heading: 'Real estate marketing for Dubai brokerages and developers',
+    label: 'Real estate',
+    heading: 'Real estate marketing for developers and launches',
     intro: '3+ years in Dubai real estate, in-house at two brokerages and for brokers directly. Off-plan launches, qualified leads and fast follow-up are what I know best.',
     cta: 'Talk about your next launch',
     whatsappMessage: "Hi ShahRukh, I'd like to talk about a real estate launch.",
     pitchHeading: 'Fewer leads. Better leads.',
-    pitch: "Most brokerages get plenty of leads. Few of them buy, and agents spend the day calling numbers that never pick up. I fix that in four places: what the ads are asked to find, the tracking that tells them who's real, the lead form, and how fast a new lead hears back.",
+    pitch: "Most property campaigns get plenty of leads. Few of them buy, and sales teams spend the day calling numbers that never pick up. I fix that in four places: what the ads are asked to find, the tracking that tells them who's real, the lead form, and how fast a new lead hears back.",
     caseSlug: 'mgi-prime-lead-quality',
     featured: {
       tag: 'Case study · Real estate · 2025–2026',
@@ -345,7 +380,7 @@ export const site = {
       stats: [
         { label: 'Qualified leads', value: 'Under 1% → 25–35%' },
         { label: 'Monthly ad spend', value: 'AED 70–100K a month' },
-        { label: 'Sales team', value: 'Better leads within days' },
+        { label: 'Sales team', value: 'Better leads within days, according to the sales team' },
       ],
     },
     rolesHeading: 'In-house real estate roles',
@@ -358,7 +393,7 @@ export const site = {
       'WhatsApp and CRM follow-up, so agents get the lead in minutes',
       'A Looker Studio dashboard that shows cost per qualified lead by project',
     ],
-    testimonialsHeading: 'What brokers say',
+    testimonialsHeading: 'What clients say',
     ctaHeading: 'Planning a launch?',
     ctaText: "Send me the project and the budget. I'll tell you how I'd run it.",
   },
@@ -401,6 +436,7 @@ export type CaseStudy = {
   cta: string
   ctaText: string
   moreLink?: { label: string; href: string }
+  hidden?: boolean // true = page still works, but it's left off the Work cards, 'More work' and the sitemap
 }
 
 export const caseStudies: CaseStudy[] = [
@@ -423,7 +459,7 @@ export const caseStudies: CaseStudy[] = [
     eyebrow: 'Case study · Real estate · Dubai',
     snapshot: [
       { label: 'Client', value: 'MGI Prime Real Estate, a Dubai brokerage' },
-      { label: 'Market', value: 'Dubai off-plan and secondary property' },
+      { label: 'Market', value: 'Dubai off-plan and secondary property, priced AED 850K–1.3M' },
       { label: 'Platforms', value: 'Meta, Google Ads, DV360, LinkedIn' },
       { label: 'Budget', value: 'AED 70–100K a month' },
       { label: 'My role', value: 'Senior Performance Marketing Specialist, full-time' },
@@ -431,6 +467,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     glance: [
       { label: 'Qualified leads', value: 'Under 1% → 25–35%' },
+      { label: 'Cost per qualified lead', value: 'About AED 2,500 → AED 600–900' },
       { label: 'Monthly ad spend', value: 'AED 70–100K' },
       { label: 'First sign of change', value: 'Better leads within days, according to the sales team' },
     ],
@@ -460,8 +497,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     results: [
       { metric: 'Qualified lead rate', before: 'Under 1% (about 1 in 200)', after: 'A steady 25–35%' },
-      { metric: 'Cost per qualified lead', before: '[NUMBER NEEDED: AED]', after: '[NUMBER NEEDED: AED]' },
-      { metric: 'Monthly ad spend', before: '[NUMBER NEEDED: AED before]', after: 'AED 70–100K' },
+      { metric: 'Cost per qualified lead', before: 'About AED 2,500', after: 'AED 600–900' },
       { metric: 'Time to result', before: '', after: '2 months' },
     ],
     measured: [
@@ -494,7 +530,7 @@ export const caseStudies: CaseStudy[] = [
       { label: 'Client', value: 'BeVita.Pk, an online store selling imported health and wellness brands' },
       { label: 'Market', value: 'Pakistan (figures in PKR)' },
       { label: 'Platforms', value: 'Meta, TikTok' },
-      { label: 'Budget', value: '[NUMBER NEEDED: PKR a month]' },
+      { label: 'Budget', value: 'About PKR 200K a month' },
       { label: 'My role', value: 'Freelance, running strategy and campaigns' },
       { label: 'Duration', value: '10 months, 2023–2024' },
     ],
@@ -567,7 +603,7 @@ export const caseStudies: CaseStudy[] = [
       { label: 'Duration', value: '[DETAIL NEEDED: months], 2023–2024' },
     ],
     glance: [
-      { label: 'Cost per lead', value: '19% lower' },
+      { label: 'Cost per lead', value: 'AED 178 → about AED 144 (19% lower)' },
       { label: 'Qualified leads', value: '40% more' },
       { label: 'Timeframe', value: 'Within about a month' },
     ],
@@ -595,7 +631,7 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     results: [
-      { metric: 'Cost per lead', before: '[NUMBER NEEDED]', after: '19% lower' },
+      { metric: 'Cost per lead', before: 'AED 178', after: 'About AED 144 (19% lower)' },
       { metric: 'Qualified leads a month', before: '[NUMBER NEEDED]', after: '40% more' },
       { metric: 'Timeframe', before: '', after: 'Within about a month' },
     ],
@@ -610,8 +646,70 @@ export const caseStudies: CaseStudy[] = [
     moreLink: { label: 'Ads and tracking audit', href: '/#services' },
   },
   {
+    // His own full-time role, so the company is named. Vincitore can be named (approved 4 Dec).
+    slug: 'qemat-digital-function',
+    client: 'Qemat Al Ebdaa Real Estate',
+    cardTag: 'Real estate · 2023–2025 · Full-time role',
+    title: "Built a brokerage's marketing from zero: traffic up 38% in 4 months",
+    summary: 'A brokerage with no digital marketing. I built the team, the website, the social channels and the paid campaigns, and led a team of 4.',
+    industry: 'Real estate',
+    sector: 'Real estate',
+    platforms: '[ASK: platforms used at Qemat, e.g. Meta · Google Ads]',
+    year: '2023–2025',
+    highlight: 'Built the marketing function from zero. Website traffic up 38% in 4 months, social from 0 to 9,000 followers.',
+    seoTitle: 'Real Estate Marketing Built From Zero, Dubai | ShahRukh Sulehry',
+    seoDescription: 'How I built the digital marketing function at a Dubai brokerage from scratch: website traffic up 38% in 4 months, social from 0 to 9,000 followers, and a Top 5 broker ranking with Vincitore.',
+    ogTitle: "Built a brokerage's marketing from zero: traffic up 38% in 4 months",
+    ogDescription: 'No team, no tracked campaigns, no social presence. Then a team of 4, 9,000 followers and a Top 5 broker ranking with Vincitore.',
+    eyebrow: 'Case study · Real estate · Dubai · Full-time role',
+    snapshot: [
+      { label: 'Company', value: 'Qemat Al Ebdaa Real Estate, a Dubai brokerage' },
+      { label: 'Platforms', value: '[ASK: platforms used, e.g. Meta, Google Ads]' },
+      { label: 'My role', value: 'Digital Marketing Manager, full-time, leading a team of 4' },
+      { label: 'Duration', value: 'Mar 2023 – May 2025' },
+    ],
+    glance: [
+      { label: 'Website traffic', value: 'Up 38% in 4 months' },
+      { label: 'Social following', value: '0 → 9,000' },
+      { label: 'Qualified lead rate', value: 'Held at 20–30%' },
+      { label: 'Developer ranking', value: 'Top 5 broker with Vincitore' },
+    ],
+    sections: [
+      {
+        heading: 'The problem',
+        paragraphs: ["The brokerage had no digital marketing at all. No team, no tracked campaigns and no social presence. Leads came from agents' own contacts."],
+      },
+      {
+        heading: 'What I did',
+        bullets: [
+          'Built the digital marketing function from scratch and hired and led a team of 4.',
+          'Rebuilt the website for enquiries and set up tracking. [ASK: what changed on the site]',
+          'Started the social channels and grew them from 0 to 9,000 followers.',
+          'Ran paid campaigns for off-plan launches. [ASK: platforms and one example]',
+          'Set a qualified-lead rule with the sales team and reported against it.',
+        ],
+      },
+      {
+        heading: 'Tools',
+        paragraphs: ['[ASK: e.g. Meta Ads · Google Ads · GA4 · Google Tag Manager · CRM name]'],
+      },
+    ],
+    results: [
+      { metric: 'Website traffic', before: '', after: 'Up 38% in 4 months' },
+      { metric: 'Social followers', before: '', after: '0 → 9,000' },
+      { metric: 'Qualified lead rate', before: '', after: '20–30%, held' },
+      { metric: 'Developer ranking', before: '', after: 'Top 5 broker with Vincitore' },
+    ],
+    measured: [],
+    learned: '',
+    cta: 'Building a marketing function, or fixing one?',
+    ctaText: '',
+    moreLink: { label: 'More real estate work', href: '/real-estate' },
+  },
+  {
     // Client name kept private on purpose. Never add the client's name, budget or sign-up numbers.
     slug: 'global-summit-campaign',
+    hidden: true, // off the Work cards and 'More work' until the summit report arrives
     client: 'Major international summit',
     cardTag: 'Events · 2026',
     title: 'Four audiences, four platforms, three months: a summit campaign run end to end',
@@ -670,11 +768,14 @@ export const caseStudies: CaseStudy[] = [
   },
 ]
 
+/** Case studies shown on the Work cards, 'More work' and the sitemap (hidden ones keep their page). */
+export const visibleCases = caseStudies.filter((c) => !c.hidden)
+
 /** True while a line still waits for a confirmation, a tool name or a number. Such lines are hidden. */
-export const hasGap = (text: string) => /\[(?:CONFIRM|TOOL NEEDED|NUMBER NEEDED|DETAIL NEEDED|DEFINITION NEEDED)/.test(text)
+export const hasGap = (text: string) => /\[(?:CONFIRM|TOOL NEEDED|NUMBER NEEDED|DETAIL NEEDED|DEFINITION NEEDED|ASK)/.test(text)
 
 /** Hides [NUMBER NEEDED: …], [DETAIL NEEDED: …] and [DEFINITION NEEDED: …] until real information is filled in. */
 export const filled = (text: string) => {
-  const t = text.replace(/\s*\[(?:NUMBER|DETAIL|DEFINITION) NEEDED[^\]]*\]\.?,?\s*/g, ' ').trim()
+  const t = text.replace(/\s*\[(?:(?:NUMBER|DETAIL|DEFINITION) NEEDED|ASK)[^\]]*\]\.?,?\s*/g, ' ').trim()
   return t.endsWith(':') ? '' : t // a label with nothing after it ("Qualified lead:") is hidden too
 }

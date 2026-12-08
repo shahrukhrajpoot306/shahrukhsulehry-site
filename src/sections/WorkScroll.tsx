@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AnimatePresence, motion, useInView, useReducedMotion } from 'motion/react'
-import { caseStudies, site, type CaseStudy } from '../content/site'
+import { filled, site, visibleCases as caseStudies, type CaseStudy } from '../content/site'
 import { Arrow, Container, Heading, Label } from '../components/ui'
 import { track } from '../lib/track'
 
@@ -93,7 +93,7 @@ function Card({ c, offset, calm, onPick }: { c: CaseStudy; offset: number; calm:
             animate={calm || active ? { y: 0, opacity: 1 } : { y: 14, opacity: 0.3 }}
             transition={{ delay: active && !calm ? 0.45 : 0, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}>
             <p className="mt-4 leading-relaxed text-muted">{c.summary}</p>
-            <p className="mt-4 font-mono text-xs text-muted">{c.platforms}</p>
+            {filled(c.platforms) && <p className="mt-4 font-mono text-xs text-muted">{filled(c.platforms)}</p>}
             <span className="mt-auto pt-8 text-sm font-semibold text-ink group-hover:text-signal">{site.work.cta} <Arrow /></span>
           </motion.div>
         </div>

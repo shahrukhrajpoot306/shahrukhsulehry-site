@@ -1,6 +1,59 @@
 import { Link } from 'react-router-dom'
 import { filled, hasGap, site } from '../content/site'
 import { CtaLink, Heading, Label, Reveal, Section } from '../components/ui'
+import { track } from '../lib/track'
+
+/* About me: short story, right after the big statement */
+export function AboutMe() {
+  const a = site.about
+  return (
+    <Section id="about">
+      <div className="grid gap-8 lg:grid-cols-[1fr_1.6fr]">
+        <div>
+          <Label text={a.label} />
+          <Heading>{a.heading}</Heading>
+        </div>
+        <Reveal>
+          <div className="space-y-5 text-lg leading-relaxed text-ink/85">
+            {a.paragraphs.map((p, i) => (
+              <p key={p} className={i === a.paragraphs.length - 1 ? 'font-semibold text-ink' : ''}>{p}</p>
+            ))}
+          </div>
+        </Reveal>
+      </div>
+    </Section>
+  )
+}
+
+/* For employers: the short version for hiring managers, after Experience */
+export function Employers() {
+  const e = site.employers
+  return (
+    <Section id="employers">
+      <Label text={e.label} />
+      <Heading>{e.heading}</Heading>
+      <p className="mt-5 max-w-2xl text-lg text-muted">{e.intro}</p>
+      <div className="mt-10 grid gap-4 sm:grid-cols-2">
+        {e.points.map((p, i) => (
+          <Reveal key={p.title} delay={(i % 2) * 0.06} className="h-full">
+            <div className="h-full rounded-2xl border border-line bg-surface p-6">
+              <p className="font-mono text-xs text-signal">0{i + 1}</p>
+              <h3 className="mt-3 font-display text-xl font-semibold">{p.title}</h3>
+              <p className="mt-2 leading-relaxed text-muted">{p.body}</p>
+            </div>
+          </Reveal>
+        ))}
+      </div>
+      <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
+        <CtaLink href={site.contact.cvUrl} event="cv_download" location="employers">{e.cta}</CtaLink>
+        <a href={`mailto:${site.contact.email}`} onClick={() => track('email_click', { location: 'employers' })} className="text-sm font-semibold hover:text-signal">
+          {site.contact.email}
+        </a>
+        <p className="font-mono text-xs tracking-wide text-muted sm:ml-auto">{e.details}</p>
+      </div>
+    </Section>
+  )
+}
 
 /* 08 — Experience (matches the CV) */
 export function Experience() {

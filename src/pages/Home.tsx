@@ -4,7 +4,7 @@ import Hero from '../sections/Hero'
 import { Problem, Sectors, Services, Toolkit } from '../sections/Proof'
 import { Work } from '../sections/WorkScroll'
 import { Deal, Steps, Tools } from '../sections/Process'
-import { Experience, Faq, Testimonials } from '../sections/About'
+import { AboutMe, Employers, Experience, Faq, Testimonials } from '../sections/About'
 import { Contact } from '../sections/Contact'
 import { lazy, Suspense, useEffect, useState } from 'react'
 
@@ -21,11 +21,13 @@ export default function Home() {
     <>
       <Hero />
       {mounted ? <Suspense fallback={<div className="h-64" />}><Statement /></Suspense> : <div className="h-64" />}
+      <AboutMe />
       <Problem />
       <Services />
       <Toolkit />
       <Work />
       <Experience />
+      <Employers />
       <Testimonials />
       <Sectors />
       <Steps />

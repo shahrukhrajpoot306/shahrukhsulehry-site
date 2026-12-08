@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { caseStudies, filled, site } from '../content/site'
+import { caseStudies, filled, site, visibleCases } from '../content/site'
 import NotFound from './NotFound'
 import { whatsappUrl } from '../lib/links'
 import { useSeo } from '../lib/useSeo'
@@ -19,9 +19,10 @@ function Facts({ items, caption, big }: { items: { label: string; value: string 
   return (
     <section aria-label={caption}>
       <p className="font-mono text-xs tracking-widest text-muted uppercase">{caption}</p>
-      <dl className={`mt-4 grid gap-px overflow-hidden rounded-2xl border border-line bg-line ${big ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
-        {shown.map((x) => (
-          <div key={x.label} className="bg-bg p-5">
+      <dl className={`mt-4 grid gap-px overflow-hidden rounded-2xl border border-line bg-line ${big ? (shown.length === 4 ? 'sm:grid-cols-2 lg:grid-cols-4' : 'sm:grid-cols-3') : 'sm:grid-cols-2'}`}>
+        {shown.map((x, i) => (
+          // an odd last item in the two-column list fills the row, so no empty grey cell shows
+          <div key={x.label} className={`bg-bg p-5 ${!big && shown.length % 2 && i === shown.length - 1 ? 'sm:col-span-2' : ''}`}>
             <dt className="font-mono text-[11px] tracking-widest text-muted uppercase">{x.label}</dt>
             <dd className={big ? 'mt-2 font-display text-xl font-semibold text-balance' : 'mt-1 text-ink/90'}>{x.value}</dd>
           </div>
@@ -63,6 +64,7 @@ function CaseStudyPage({ cs }: { cs: (typeof caseStudies)[number] }) {
           const paragraphs = s.paragraphs?.map(filled).filter(Boolean) ?? []
           const bullets = s.bullets?.map(filled).filter(Boolean) ?? []
           const steps = s.steps?.map((x) => ({ ...x, body: filled(x.body) })).filter((x) => x.body) ?? []
+          if (!paragraphs.length && !bullets.length && !steps.length) return null
           return (
             <Block key={s.heading} heading={s.heading}>
               {paragraphs.map((p) => <p key={p} className="mt-4 text-lg leading-relaxed text-ink/85">{p}</p>)}
@@ -118,16 +120,20 @@ function CaseStudyPage({ cs }: { cs: (typeof caseStudies)[number] }) {
           )}
         </Block>
 
-        <Block heading="What I learned">
-          <p className="mt-4 text-lg leading-relaxed text-ink/85">{cs.learned}</p>
-          {cs.moreLink && (
-            <Link to={cs.moreLink.href} className="mt-6 inline-block text-sm font-semibold hover:text-signal">{cs.moreLink.label} →</Link>
-          )}
-        </Block>
+        {filled(cs.learned) ? (
+          <Block heading="What I learned">
+            <p className="mt-4 text-lg leading-relaxed text-ink/85">{filled(cs.learned)}</p>
+            {cs.moreLink && (
+              <Link to={cs.moreLink.href} className="mt-6 inline-block text-sm font-semibold hover:text-signal">{cs.moreLink.label} →</Link>
+            )}
+          </Block>
+        ) : cs.moreLink && (
+          <Link to={cs.moreLink.href} className="mt-10 inline-block text-sm font-semibold hover:text-signal">{cs.moreLink.label} →</Link>
+        )}
 
         <div className="mt-16 rounded-3xl border border-signal/30 bg-signal/[0.06] p-8 sm:p-12">
           <h2 className="font-display text-2xl font-semibold sm:text-3xl">{cs.cta}</h2>
-          <p className="mt-3 text-lg text-ink/85">{cs.ctaText}</p>
+          {filled(cs.ctaText) && <p className="mt-3 text-lg text-ink/85">{filled(cs.ctaText)}</p>}
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
             <CtaLink href={whatsappUrl} event="whatsapp_click" location="case_study"><WaIcon /> WhatsApp me</CtaLink>
             <CtaLink href={site.contact.cvUrl} event="cv_download" location="case_study" variant="ghost">{site.hero.ctaCv}</CtaLink>
@@ -138,7 +144,7 @@ function CaseStudyPage({ cs }: { cs: (typeof caseStudies)[number] }) {
         <nav aria-label="More case studies" className="mt-20">
           <h2 className="font-mono text-xs tracking-widest text-muted uppercase">More work</h2>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-            {caseStudies.filter((c) => c.slug !== cs.slug).map((c) => (
+            {visibleCases.filter((c) => c.slug !== cs.slug).map((c) => (
               <li key={c.slug}>
                 <Link to={`/work/${c.slug}`} className="block h-full rounded-2xl border border-line p-5 transition-colors hover:border-signal/50">
                   <span className="font-mono text-[11px] tracking-widest text-signal uppercase">{c.industry}</span>

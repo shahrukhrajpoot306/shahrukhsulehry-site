@@ -31,7 +31,7 @@ const page = (title, desc, path, { body = drawn(path), head = '', ogTitle = titl
     .replace('</head>', () => `${head}</head>`)
 
 // Home page: always take title + description from site.ts, so link previews never go stale
-const { site, caseStudies, hasGap } = await import('../src/content/site.ts')
+const { site, caseStudies, visibleCases, hasGap } = await import('../src/content/site.ts')
 // FAQ data for Google: the same questions and answers as the FAQ section, word for word
 const faq = ld({
   '@context': 'https://schema.org',
@@ -71,7 +71,7 @@ writeFileSync(
 )
 
 // sitemap.xml: home + real estate page + every case study
-const urls = ['/', '/real-estate', ...caseStudies.map((c) => `/work/${c.slug}`)]
+const urls = ['/', '/real-estate', ...visibleCases.map((c) => `/work/${c.slug}`)]
 const today = new Date().toISOString().slice(0, 10)
 writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

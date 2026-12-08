@@ -49,14 +49,6 @@ export default function Hero() {
               <p className="font-mono text-xs tracking-widest text-muted uppercase">{h.eyebrow}</p>
             </div>
 
-            <p className="mt-5 inline-flex items-center gap-2 rounded-full border border-line bg-surface/70 px-3 py-1.5 text-xs text-ink/90">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-signal opacity-60 motion-reduce:hidden" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-signal" />
-              </span>
-              {h.availability}
-            </p>
-
             {/* Real heading for Google + screen readers; the animated copy below is visual only */}
             <h1 className="sr-only">{h.headline}</h1>
             <div aria-hidden="true">

@@ -41,7 +41,7 @@ export const ICONS: Record<string, string> = {
   target: 'M12 3a9 9 0 110 18 9 9 0 010-18zM12 7a5 5 0 110 10 5 5 0 010-10zM12 11a1 1 0 110 2 1 1 0 010-2z',
 }
 
-/* 02 — Services: three packages (React Bits: SpotlightCard) */
+/* 02 — Services: three packages plus a small agencies card (React Bits: SpotlightCard) */
 export function Services() {
   const s = site.services
   return (
@@ -80,6 +80,20 @@ export function Services() {
           </Reveal>
         ))}
       </div>
+      <Reveal>
+        <div className="mt-4 grid gap-2 rounded-2xl border border-line bg-surface p-6 sm:grid-cols-[1fr_auto] sm:items-center sm:gap-x-8 sm:p-8">
+          <div className="min-w-0">
+            <p className="font-mono text-xs text-signal">04</p>
+            <h3 className="mt-2 font-display text-xl font-semibold">{s.agencies.title}</h3>
+            <p className="mt-2 leading-relaxed text-muted">{s.agencies.for}</p>
+            <p className="mt-1 leading-relaxed text-ink/90">{s.agencies.get}</p>
+          </div>
+          <a href={waLink(s.agencies.ask)} target="_blank" rel="noopener noreferrer" onClick={() => track('whatsapp_click', { location: 'package_agencies' })}
+            className="mt-4 text-sm font-semibold whitespace-nowrap text-ink hover:text-signal sm:mt-0">
+            {s.askCta} <Arrow />
+          </a>
+        </div>
+      </Reveal>
       <Reveal>
         <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" onClick={() => track('whatsapp_click', { location: 'services_card' })}
           className="mt-4 flex flex-col gap-3 rounded-2xl bg-signal p-6 text-bg transition hover:brightness-110 sm:flex-row sm:items-center sm:justify-between">
@@ -149,11 +163,22 @@ export function Sectors() {
             </>
           )
           if (!it.link) return <div key={it.title} className={card}>{body}</div>
+          if (it.link === 'whatsapp') {
+            const ask = 'ask' in it ? it.ask : undefined
+            return (
+              <a key={it.title} href={ask ? waLink(ask) : whatsappUrl} target="_blank" rel="noopener noreferrer" onClick={() => track('whatsapp_click', { location: 'sectors_agencies' })} className={card}>
+                <p className="font-mono text-xs text-muted group-hover:text-signal">{String(i + 1).padStart(2, '0')}</p>
+                <h3 className="mt-3 font-display text-xl font-semibold">{it.title}</h3>
+                <p className="mt-2 leading-relaxed text-muted">{it.body}</p>
+                <span className="mt-auto pt-6 text-sm font-semibold text-ink/80 group-hover:text-signal">{s.whatsappCta} <Arrow /></span>
+              </a>
+            )
+          }
           const to = it.link.startsWith('/') ? it.link : `/work/${it.link}`
           return <Link key={it.title} to={to} onClick={() => track('case_study_click', { location: 'sectors', case: it.link })} className={card}>{body}</Link>
         })}
         <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" onClick={() => track('whatsapp_click', { location: 'sectors_card' })}
-          className="flex h-full flex-col bg-signal p-6 text-bg transition hover:brightness-110 sm:p-8">
+          className="flex h-full flex-col bg-signal p-6 text-bg transition hover:brightness-110 sm:col-span-2 sm:p-8 lg:col-span-3">
           <h3 className="font-display text-xl font-semibold">{s.otherCard.title}</h3>
           <p className="mt-2 leading-relaxed text-bg/75">{s.otherCard.body}</p>
           <span className="mt-auto pt-6 text-sm font-semibold">{s.otherCard.cta} <Arrow /></span>
