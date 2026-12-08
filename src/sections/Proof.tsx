@@ -49,15 +49,15 @@ export function Services() {
       <Label text={s.label} />
       <Heading>{s.heading}</Heading>
       <p className="mt-5 max-w-2xl text-lg text-muted">{s.intro}</p>
-      <div className="mt-10 grid gap-4 md:grid-cols-2">
-        {s.packages.map((pk, i) => (
+      <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+        {s.packages.slice(0, 4).map((pk, i) => (
           <Reveal key={pk.title} delay={i * 0.06} className="h-full">
             <SpotlightCard
               spotlightColor="rgba(61, 220, 132, 0.3)"
-              className="flex h-full flex-col !rounded-2xl !p-6 sm:!p-8 [--spotlight-card-surface:#14161A]"
+              className="flex h-full flex-col !rounded-2xl !p-6 [--spotlight-card-surface:#14161A]"
             >
               <p className="font-mono text-xs text-signal">0{i + 1}</p>
-              <h3 className="mt-3 font-display text-2xl font-semibold">{pk.title}</h3>
+              <h3 className="mt-3 font-display text-xl font-semibold text-balance">{pk.title}</h3>
               <p className="mt-2 leading-relaxed text-muted">{pk.for}</p>
               <p className="mt-6 font-mono text-[11px] tracking-widest text-muted uppercase">What's included</p>
               <ul className="mt-3 space-y-2">
@@ -80,6 +80,28 @@ export function Services() {
           </Reveal>
         ))}
       </div>
+      {/* Any package after the first four: a wide card under the row */}
+      {s.packages.slice(4).map((pk, j) => (
+        <Reveal key={pk.title}>
+          <div className="mt-4 grid gap-4 rounded-2xl border border-line bg-surface p-6 sm:p-8 lg:grid-cols-[1fr_1.4fr_auto] lg:items-center lg:gap-x-10">
+            <div className="min-w-0">
+              <p className="font-mono text-xs text-signal">{String(j + 5).padStart(2, '0')}</p>
+              <h3 className="mt-2 font-display text-xl font-semibold">{pk.title}</h3>
+              <p className="mt-2 leading-relaxed text-muted">{pk.for}</p>
+              <p className="mt-2 text-sm text-ink/80">{pk.starts}</p>
+            </div>
+            <ul className="grid min-w-0 gap-2 sm:grid-cols-2">
+              {pk.includes.map((it) => (
+                <li key={it} className="flex gap-2 text-ink/90"><span className="text-signal" aria-hidden="true">✓</span>{it}</li>
+              ))}
+            </ul>
+            <a href={waLink(pk.ask)} target="_blank" rel="noopener noreferrer" onClick={() => track('whatsapp_click', { location: `package_${j + 5}` })}
+              className="text-sm font-semibold whitespace-nowrap text-ink hover:text-signal">
+              {s.askCta} <Arrow />
+            </a>
+          </div>
+        </Reveal>
+      ))}
       <Reveal>
         <div className="mt-4 grid gap-2 rounded-2xl border border-line bg-surface p-6 sm:grid-cols-[1fr_auto] sm:items-center sm:gap-x-8 sm:p-8">
           <div className="min-w-0">

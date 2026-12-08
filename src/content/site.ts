@@ -123,7 +123,7 @@ export const site = {
   services: {
     label: '02 / Services',
     heading: 'Ways to work with me',
-    intro: 'Start with an audit, launch new campaigns, hand me the monthly running, or get a website built. The price depends on your platforms and budget. You get a clear quote before anything starts.',
+    intro: 'Start with an audit, launch new campaigns, hand me the monthly running, get a website built, or fix your tracking. The price depends on your platforms and budget. You get a clear quote before anything starts.',
     packages: [
       {
         title: 'Ads audit',
@@ -171,8 +171,20 @@ export const site = {
         starts: 'A 15-minute call about what you sell and who buys.',
         ask: 'Hi ShahRukh, I need a website or landing page.',
       },
+      {
+        title: 'Tracking and attribution',
+        for: "Every platform shows a different number, and you can't tell which ad brought the sale.",
+        includes: [
+          'Every call, form, WhatsApp message and sale tracked',
+          'GA4, Google Tag Manager and Meta Conversions API set up properly',
+          'Leads matched to your CRM, so the ads learn from real buyers',
+          'A live dashboard showing which ad brought each lead',
+        ],
+        starts: 'View-only access to your accounts and website. Usually done in 1–2 weeks.',
+        ask: "Hi ShahRukh, I'd like help with tracking and attribution.",
+      },
     ],
-    // Small fifth card under the packages
+    // Small card under the packages
     agencies: {
       title: 'For agencies',
       for: 'You need extra paid media hands on client accounts.',
@@ -187,12 +199,13 @@ export const site = {
   toolkit: {
     label: '03 / How I work',
     heading: 'How I work',
-    intro: 'The same five steps on every account, from plan to report.',
+    intro: 'The same six steps on every account, from plan to report.',
     items: [
       { title: 'Audit', body: 'I check your campaigns, ads, landing pages and budget split first, to see where money is being lost.', tech: 'Ad account, GA4 and website review' },
       { title: 'Strategy', body: "Which platforms, which audiences, how the budget splits, and what a good result looks like before a dirham is spent.", tech: 'Market and competitor review · Budget plan · Measurement setup' },
       { title: 'Structure', body: "Campaigns are organised around people ready to buy, with the right searches and audiences, so budget isn't wasted.", tech: 'Google Search · Performance Max · DV360 · Meta · LinkedIn · TikTok' },
       { title: 'Creative and follow-up', body: 'Clear ads and landing pages, tested against each other. Automatic WhatsApp replies, so new leads hear back in minutes.', tech: 'Ad and landing page tests · WhatsApp and email automation · Zapier' },
+      { title: 'Optimisation', body: "After launch, I check results every week. Budget moves to what brings qualified leads, weak ads and searches are cut, and new creative is tested against the winners.", tech: 'Budget and bid changes · Audience and keyword pruning · A/B creative and landing page tests' },
       { title: 'Reporting', body: 'Live dashboards that show what each lead cost and how many were qualified. Built for owners and directors.', tech: 'Looker Studio · reported to Chairman and VP level' },
     ],
     first30: {
@@ -293,7 +306,7 @@ export const site = {
     heading: 'Experience',
     roles: [
       { company: 'A Bunch of Creatives FZE', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'Jun 2026 – Present', highlight: 'I run paid campaigns for several business units and clients: real estate, a creative studio, a global event and a consumer brand. I manage AED 100–150K a month in ad spend across these accounts, from planning to reporting.' },
-      { company: 'MGI Prime Real Estate', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'May 2025 – Mar 2026', highlight: 'Took qualified leads from under 1% to a steady 25–35%. Managed AED 70–100K a month across Google, Meta, DV360 and LinkedIn. Built Looker Studio dashboards for the Chairman and VP.' },
+      { company: 'MGI Prime Real Estate', place: 'Dubai', title: 'Performance Marketing Manager', dates: 'May 2025 – Mar 2026', highlight: 'Took qualified leads from under 1% to a steady 25–35%. Managed AED 70–100K a month across Google, Meta, DV360 and LinkedIn. Built Looker Studio dashboards for the Chairman and VP.' },
       { company: 'Qemat Al Ebdaa Real Estate', place: 'Dubai', title: 'Digital Marketing Manager', dates: 'Mar 2023 – May 2025', highlight: 'Built the digital marketing function from zero. Reached Top 5 broker status with Vincitore. Held a 20–30% qualified lead rate and grew website traffic 38% in 4 months.' },
       { company: 'Fighter Group of Companies', place: 'Sialkot', title: 'Digital Marketing Manager, B2B', dates: 'Feb 2022 – Mar 2023', highlight: 'Found wholesale buyers in the UK, Canada and Europe for an export manufacturer, through Google Ads, LinkedIn and email.' },
       { company: 'Capslock Software House', place: 'Lahore', title: 'Digital Marketing Manager, Growth and SEO', dates: 'May 2021 – Feb 2022', highlight: 'Ran Google, LinkedIn and Meta campaigns for SaaS and e-commerce clients. Built landing pages and handled SEO.' },
@@ -473,7 +486,7 @@ export const caseStudies: CaseStudy[] = [
       { label: 'Market', value: 'Dubai off-plan and secondary property, priced AED 850K–1.3M' },
       { label: 'Platforms', value: 'Meta, Google Ads, DV360, LinkedIn' },
       { label: 'Budget', value: 'AED 70–100K a month' },
-      { label: 'My role', value: 'Senior Performance Marketing Specialist, full-time' },
+      { label: 'My role', value: 'Performance Marketing Manager, full-time' },
       { label: 'Duration', value: 'May 2025 – Mar 2026' },
     ],
     glance: [
