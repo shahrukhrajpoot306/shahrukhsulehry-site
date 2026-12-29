@@ -61,7 +61,13 @@ export default function RealEstate() {
             <div key={x.company} className="rounded-2xl border border-line bg-surface p-6 sm:p-8">
               <p className="font-mono text-xs text-muted">{x.dates}</p>
               <h3 className="mt-2 font-display text-xl font-semibold">{x.company}</h3>
-              <p className="text-ink/80">{x.title}</p>
+              {'steps' in x ? (
+                x.steps.map((st) => (
+                  <p key={st.title} className="text-ink/80">{st.title} <span className="font-mono text-sm text-muted">· {st.dates}</span></p>
+                ))
+              ) : (
+                <p className="text-ink/80">{x.title}</p>
+              )}
               <p className="mt-4 leading-relaxed text-muted">{filled(x.highlight)}</p>
             </div>
           ))}

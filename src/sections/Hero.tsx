@@ -62,7 +62,8 @@ export default function Hero() {
               />
             </div>
 
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">{h.sub}</p>
+            {h.line && <p className="mt-6 max-w-xl font-display text-lg font-medium text-ink/90 sm:text-xl">{h.line}</p>}
+            <p className={`${h.line ? 'mt-3' : 'mt-6'} max-w-xl text-base leading-relaxed text-muted sm:text-lg`}>{h.sub}</p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <StarWhatsApp location="hero" />

@@ -53,9 +53,9 @@ export const site = {
   seo: {
     title: 'Performance Marketing Specialist in Dubai | ShahRukh Sulehry',
     description:
-      'Performance marketing for Dubai businesses that need real leads. Google, Meta, LinkedIn and TikTok ads, with tracking that shows which leads become sales.',
-    ogTitle: 'Performance marketing for Dubai businesses that need real leads',
-    ogDescription: 'Ads tracked from first click to sale. Real estate, e-commerce and service businesses. Budgets up to AED 150K a month.',
+      'I turn ad budgets into growth you can measure. Google, Meta, LinkedIn and TikTok ads, landing pages, tracking and WhatsApp follow-up, since 2019.',
+    ogTitle: 'I turn ad budgets into growth you can measure.',
+    ogDescription: 'I turn ad budgets into growth you can measure. Google, Meta, LinkedIn and TikTok ads, landing pages, tracking and WhatsApp follow-up, since 2019.',
   },
 
   // ---------- Top navigation ----------
@@ -70,8 +70,9 @@ export const site = {
   // ---------- 1. Hero ----------
   hero: {
     eyebrow: 'Senior Performance Marketing Specialist · Based in Dubai',
-    headline: 'Performance marketing for businesses that need real leads.',
-    sub: "Since 2019 I've planned and run Google, Meta, LinkedIn, TikTok and Snapchat campaigns on budgets up to AED 150K a month. Strategy, ads, creative, landing pages and websites, start to finish.",
+    headline: 'I turn ad budgets into growth you can measure.',
+    line: 'Software engineer by degree. Performance marketer by choice.',
+    sub: 'Google, Meta, LinkedIn and TikTok ads, landing pages, tracking and WhatsApp follow-up, since 2019.',
     ctaWhatsapp: 'WhatsApp me',
     ctaBook: 'Book a 15-min call',
     ctaCv: 'View my CV (PDF)',
@@ -88,7 +89,7 @@ export const site = {
     { figure: '19% lower', label: 'cost per lead, with 40% more qualified leads, within about a month', tag: 'Home services', slug: 'home-maintenance-google-ads' },
   ],
   // One line under the three results: the scale of the work
-  proofScope: ['Up to AED 150K a month managed', 'Reported to Chairman and VP', 'Google, Meta, LinkedIn, TikTok, DV360'],
+  proofScope: ['AED 70–100K a month managed at MGI Prime', 'Reported to Chairman and VP', 'Google, Meta, LinkedIn, TikTok, DV360'],
 
   // ---------- 2b. Big statement (words light up as you scroll) ----------
   statement: {
@@ -100,9 +101,10 @@ export const site = {
     label: 'About',
     heading: 'About me',
     paragraphs: [
-      "I'm a performance marketer based in Dubai. Since 2019 I've planned and run paid ads for real estate, online stores, service companies, an export manufacturer and agencies.",
-      "I do the whole job myself: the strategy, the media buying, the ad creative, the landing pages, and the website if you don't have one. I've managed budgets up to AED 150K a month, built a marketing team from zero, and reported to a Chairman and VP.",
-      "I judge my work on one thing: did it bring in people who buy. If your budget is too small for the goal, I'll tell you before you spend it.",
+      "I started in 2019 with one website client who asked me to run their ads too. Since then, I’ve built a Dubai brokerage’s marketing from zero and led a team of 4. At another brokerage, I took qualified leads from under 1% to 25–35% in 2 months.",
+      'I connect the ads, landing pages, tracking and WhatsApp follow-up, so you can see what each campaign brings back.',
+      "If your budget is too small for the goal, I’ll tell you before you spend it.",
+      'Serious about growth. Honest about numbers.',
     ],
   },
 
@@ -124,7 +126,7 @@ export const site = {
     heading: 'One person, start to finish',
     items: [
       { title: 'Strategy and execution, one person.', body: 'The person who plans your campaigns is the person who runs them. Nothing gets lost in a hand-off.' },
-      { title: 'Direct access.', body: 'You message me on WhatsApp, not an account manager. You get an answer the same day.' },
+      { title: 'Direct access.', body: 'You message me on WhatsApp, not an account manager.' },
       { title: 'Straight answers.', body: 'If your budget is too small for the goal, I tell you before you spend it.' },
       { title: 'Websites included.', body: "No website, or one that doesn't bring enquiries? I build it, so your ads have somewhere good to send people." },
     ],
@@ -151,12 +153,12 @@ export const site = {
       },
       {
         title: 'Campaign launch',
-        tags: ['Campaign strategy', 'Audience research', 'Ad creative', 'Landing pages'],
+        tags: ['Campaign strategy', 'Audience research', 'Ad copy', 'Landing pages'],
         for: 'You want ads built properly from day one.',
         includes: [
           'A campaign plan: platforms, audiences, budget split',
           'Campaigns built around people ready to buy',
-          'Copywriting and creative strategy, with ads ready to test',
+          'Ad copy and creative direction, with ads ready to test',
           'Tracking and attribution checked end to end, or built from scratch if there is none',
           'Landing pages, with every call, form and WhatsApp counted',
         ],
@@ -248,7 +250,7 @@ export const site = {
       { title: 'Marketing agencies', body: 'Paid media for your client accounts, planned, run and reported under your brand.', link: 'whatsapp', ask: "Hi ShahRukh, I run an agency and I'd like help with paid media on client accounts." },
       { title: 'Online stores', body: "E-commerce brands that want more sales. An online store's return on ad spend went from 2.3 to 6.1.", link: 'bevita-ecommerce-roas' },
       { title: 'Real estate', body: 'My deepest experience. At MGI Prime, qualified leads went from under 1% to 25–35%, and cost per qualified lead from about AED 2,500 to AED 600–900.', link: '/real-estate' },
-      { title: 'Events and launches', body: 'Sign-ups across several platforms, including a global event campaign for a major international summit.', link: '' },
+      { title: 'Events and launches', body: 'Registration campaigns on five platforms for World Police Summit 2026.', link: '' },
       { title: 'B2B and export', body: 'Manufacturers and suppliers looking for wholesale buyers abroad.', link: '' },
     ],
     otherCard: { title: 'Something else?', body: "Tell me what you sell and I'll say honestly whether I can help.", cta: 'Ask me on WhatsApp' },
@@ -288,20 +290,18 @@ export const site = {
     intro: 'Where the ads run, how I build the pages they send people to, and how I report results.',
     introWithoutAi: 'Where the ads run, how I build the pages they send people to, and how I report results.',
     groups: [
-      { title: 'Advertising', body: 'Where the ads run.', items: ['Google Ads', 'Performance Max', 'Meta (Facebook and Instagram)', 'LinkedIn Ads', 'TikTok Ads', 'Snapchat Ads', 'Programmatic (DV360)'], also: ['Full-funnel campaigns', 'A/B creative testing', 'Budget and ROI optimisation'] },
+      { title: 'Advertising', body: 'Where the ads run.', items: ['Google Ads', 'Google Ads Editor', 'Performance Max', 'Meta (Facebook and Instagram)', 'LinkedIn Ads', 'TikTok Ads', 'Snapchat Ads', 'Programmatic (DV360)'], also: ['Full-funnel campaigns', 'A/B creative testing', 'Budget and ROI optimisation'] },
       {
         title: 'AI and automation',
         body: 'AI where it finds better buyers or saves hours.',
         points: [
           'AI campaigns: Google Performance Max and Meta\'s automated campaigns, trained on qualified-lead data so they look for real buyers, not cheap clicks.',
-          'AI lead qualification: a WhatsApp assistant built with [TOOL NEEDED] that asks budget and timeline, then sends qualified leads to the CRM.',
-          'AI creative: ad copy and creative variations made with [TOOL NEEDED], then tested against each other.',
-          'AI automations: [TOOL NEEDED] workflows that move leads, send follow-ups and update reports with no copy-pasting.',
+          'Follow-up automation: WhatsApp and CRM replies, so new leads hear back in minutes and every lead is tracked through to sales. HubSpot and Zapier, and GoHighLevel at a basic level.',
         ],
       },
-      { title: 'Lead generation and follow-up', body: 'How a click becomes a conversation.', items: ['Landing page CRO', 'WhatsApp flows', 'Email sequences', 'SMS campaigns', 'CRM integrations', 'Zapier'] },
+      { title: 'Lead generation and follow-up', body: 'How a click becomes a conversation.', items: ['Landing page CRO', 'WhatsApp flows', 'Email sequences', 'SMS campaigns', 'CRM integrations', 'HubSpot', 'Zapier'] },
       { title: 'Tracking and reporting', body: 'How every lead and sale is measured.', items: ['Google Analytics 4', 'Google Tag Manager', 'Meta Conversions API', 'Attribution in GA4', 'Looker Studio live dashboards', 'Weekly reports and KPI reviews'] },
-      { title: 'Websites and landing pages', body: "Business websites, project sites and landing pages, for clients who don't have one or whose site doesn't convert. Fast on phones and SEO-ready." },
+      { title: 'Websites and landing pages', body: "Business websites, project sites and landing pages, for clients who don't have one or whose site doesn't convert. Fast on phones and ready for search.", items: ['WordPress', 'Shopify'] },
     ],
   },
 
@@ -311,19 +311,18 @@ export const site = {
     label: '05 / Experience',
     heading: 'Experience',
     roles: [
-      { company: 'A Bunch of Creatives FZE', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'Jun 2026 – Present', highlight: 'I run paid campaigns for several business units and clients: real estate, a creative studio, a global event and a consumer brand. I manage AED 100–150K a month in ad spend across these accounts, from planning to reporting.' },
+      { company: 'A Bunch of Creatives FZE', place: 'Dubai', title: 'Senior Performance Marketing Specialist', dates: 'Jun 2026 – Present', highlight: 'I run paid campaigns for several business units and clients, including real estate, a creative studio, World Police Summit 2026 and a consumer brand. I plan, run and report every campaign.' },
       { company: 'MGI Prime Real Estate', place: 'Dubai', title: 'Performance Marketing Manager', dates: 'May 2025 – Mar 2026', highlight: 'Took qualified leads from under 1% to a steady 25–35%. Managed AED 70–100K a month across Google, Meta, DV360 and LinkedIn. Built Looker Studio dashboards for the Chairman and VP.' },
-      { company: 'Qemat Al Ebdaa Real Estate', place: 'Dubai', title: 'Digital Marketing Manager', dates: 'Mar 2023 – May 2025', highlight: 'Built the digital marketing function from zero. Reached Top 5 broker status with Vincitore. Held a 20–30% qualified lead rate and grew website traffic 38% in 4 months.' },
+      { company: 'Qemat Al Ebdaa Real Estate', place: 'Dubai', title: 'Digital Marketing Manager', dates: 'Mar 2023 – May 2025', steps: [{ title: 'Digital Marketing Manager', dates: 'Jul 2024 – May 2025' }, { title: 'Digital Marketing Specialist', dates: 'Mar 2023 – Jul 2024' }], highlight: 'Built the digital marketing function from zero and led a team of 4. Reached Top 5 broker status with Vincitore. Held a 20–30% qualified lead rate and grew website traffic 38% in 4 months.' },
       { company: 'Fighter Group of Companies', place: 'Sialkot', title: 'Digital Marketing Manager, B2B', dates: 'Feb 2022 – Mar 2023', highlight: 'Found wholesale buyers in the UK, Canada and Europe for an export manufacturer, through Google Ads, LinkedIn and email.' },
-      { company: 'Capslock Software House', place: 'Lahore', title: 'Digital Marketing Manager, Growth and SEO', dates: 'May 2021 – Feb 2022', highlight: 'Ran Google, LinkedIn and Meta campaigns for SaaS and e-commerce clients. Built landing pages and handled SEO.' },
-      { company: 'Intrazix', place: 'Lahore', title: 'Digital Marketing Specialist', dates: 'Dec 2019 – Apr 2021', highlight: 'Managed Google and Meta campaigns and SEO for client websites on WordPress and Shopify.' },
+      { company: 'Capslock Software House', place: 'Lahore', title: 'Digital Marketing and Growth Manager', dates: 'May 2021 – Feb 2022', highlight: 'Ran Google, LinkedIn and Meta campaigns for SaaS, e-commerce and other agency clients, and built WordPress landing pages.' },
+      { company: 'Intrazix', place: 'Lahore', title: 'Digital Marketing Specialist', dates: 'Dec 2019 – Apr 2021', highlight: 'Ran Google and Meta campaigns for local and international agency clients on WordPress and Shopify.' },
     ],
     certsHeading: 'Certifications',
     certs: [
-      'Google Ads Search, Google Skillshop, 2025',
+      'Google Ads Search, Google Skillshop, 2026',
+      'Google Analytics, Google Skillshop, 2026',
       'Fundamentals of Digital Marketing, Google Skillshop, 2022',
-      'Advertising with Meta, Coursera, 2021',
-      'Digital Marketing, HubSpot, 2020',
     ],
     education: 'BSc Software Engineering, Superior University, 2016–2020',
     cvLink: 'View my CV (PDF)',
@@ -335,9 +334,9 @@ export const site = {
     heading: 'What I bring to a team',
     intro: 'The short version, for hiring managers.',
     points: [
-      { title: "Budgets I've owned", body: 'AED 70–100K a month at MGI Prime. AED 100–150K a month now, across several accounts.' },
+      { title: "Budgets I've owned", body: 'AED 70–100K a month at MGI Prime, across Google, Meta, DV360 and LinkedIn.' },
       { title: 'Leading and reporting', body: 'Led a team of 4 at Qemat Al Ebdaa. Built Looker Studio dashboards for a Chairman and VP, showing cost per lead and qualified leads.' },
-      { title: 'The whole job, not one part', body: 'Strategy, media buying, creative testing, landing pages and websites. I can run a channel or the whole paid mix.' },
+      { title: 'The whole job, not one part', body: 'Strategy, media buying, ad copy and creative direction, landing pages and websites. I can run a channel or the whole paid mix.' },
       { title: 'Used to working remotely', body: "I've run campaigns for clients and buyers in several countries without being in the same room. Shared dashboards and weekly reports mean you see the numbers without a meeting." },
     ],
     details: 'Based in Dubai, UAE resident',
@@ -370,10 +369,8 @@ export const site = {
       { q: 'Can you work remotely?', a: "Yes. I've run campaigns for clients and buyers in several countries. I work in shared dashboards and weekly reports, so you always see the numbers without a meeting." },
       { q: 'Do you work with smaller businesses?', a: "Yes, if the budget fits the goal. I'll tell you honestly what makes sense before you spend anything." },
       { q: 'What does it cost?', a: 'It depends on how many platforms you need and how big your ad budget is. After a 15-minute call, you get a clear price before anything starts.' },
-      { q: 'How much should I spend on ads?', a: "It depends on your business and your area. I've managed budgets from small local campaigns up to AED 150K a month. I'll tell you honestly if your budget is too small for the goal." },
+      { q: 'How much should I spend on ads?', a: "It depends on your business and your area. I've managed budgets from small local campaigns to AED 70–100K a month. I'll tell you honestly if your budget is too small for the goal." },
       { q: 'Who owns the ad accounts?', a: 'You do. Everything is set up in your name, and you can remove my access at any time.' },
-      // Hidden until the AI tool names are filled in
-      { q: 'Do you use AI in your campaigns?', a: 'Yes, where it improves results. Performance Max and Meta\'s automated campaigns learn from the qualified-lead data I send them. I also build AI automations with [TOOL NEEDED], for example a WhatsApp assistant that asks budget and timeline before a lead reaches your sales team. Every report shows what the AI did and what it cost.' },
       { q: 'How soon will I see results?', a: 'Setup takes the first 1–2 weeks. Most accounts need 4–6 weeks of real data before results are steady.' },
       { q: 'What counts as a qualified lead?', a: 'A lead your sales team accepts as a real buyer. We agree the exact rule at the start, for example budget, timeline and a working phone number, and I report against it every month.' },
     ],
@@ -397,14 +394,14 @@ export const site = {
     ogDescription: 'Fewer leads. Better leads. Qualified leads from under 1% to 25–35% at a Dubai brokerage.',
     label: 'Real estate',
     heading: 'Real estate marketing for developers and launches',
-    intro: '3+ years in Dubai real estate, in-house at two brokerages and for brokers directly. Off-plan launches, qualified leads and fast follow-up are what I know best.',
+    intro: '3+ years in Dubai real estate, in-house at two brokerages and for brokers directly. Before Dubai, I ran campaigns for two real estate companies in Pakistan. Off-plan launches, qualified leads and fast follow-up are what I know best.',
     cta: 'Talk about your next launch',
     whatsappMessage: "Hi ShahRukh, I'd like to talk about a real estate launch.",
     pitchHeading: 'Fewer leads. Better leads.',
     pitch: "Most property campaigns get plenty of leads. Few of them buy, and sales teams spend the day calling numbers that never pick up. I fix that with the right campaign goal, sharper creative, a lead form that filters, and fast follow-up.",
     caseSlug: 'mgi-prime-lead-quality',
     featured: {
-      tag: 'Case study · Real estate · 2025–2026',
+      tag: 'Case study · Real estate · 2025',
       title: 'Qualified leads from under 1% to 25⁠–⁠35% at MGI Prime',
       summary: 'Leads came in, but almost none became buyers. I changed what the ads were asked to find, fixed the tracking and connected follow-up to the CRM.',
       stats: [
@@ -476,7 +473,7 @@ export const caseStudies: CaseStudy[] = [
     slug: 'mgi-prime-lead-quality',
     metrics: ['Under 1% → 25–35% qualified leads', 'AED 2,500 → 600–900 per qualified lead', '2 months'],
     client: 'MGI Prime Real Estate',
-    cardTag: 'Real estate · 2025–2026 · Full-time role',
+    cardTag: 'Real estate · 2025 · Full-time role',
     title: 'Qualified leads from under 1% to 25⁠–⁠35% in 2 months', // ⁠ keeps 25–35% on one line
     summary: 'Leads came in, but almost none became buyers. I changed what the ads were asked to find, fixed the tracking and connected follow-up to the CRM.',
     industry: 'Real estate',
@@ -614,15 +611,15 @@ export const caseStudies: CaseStudy[] = [
     // Client name kept private.
     slug: 'home-maintenance-google-ads',
     metrics: ['AED 178 → 144 per lead', '40% more qualified leads', 'About 1 month'],
-    client: 'Home maintenance company',
+    client: 'Home maintenance company, Dubai',
     cardTag: 'Home services · 2023–2024 · Freelance',
     title: '19% lower cost per lead and 40% more qualified leads in about a month',
-    summary: 'Google Ads were sending people to a weak website, with no GA4, broken tracking and budget lost on broad match keywords. I fixed the keywords, the tracking and the website.',
+    summary: 'Google Ads were sending people to a weak website, with broken tracking and budget lost on broad keywords. I fixed the keywords, the tracking and the website.',
     industry: 'Home services',
     sector: 'Services',
     platforms: 'Google Ads · GA4 · Google Tag Manager',
     year: '2023–2024',
-    highlight: '19% lower cost per lead and 40% more qualified leads, within about a month',
+    highlight: 'Cost per lead from AED 178 to about AED 144, with 40% more qualified leads',
     seoTitle: 'Dubai Home Services Google Ads Case Study | ShahRukh Sulehry',
     seoDescription: 'How fixing keywords, tracking and the website gave a home maintenance company 19% lower cost per lead and 40% more qualified leads within about a month.',
     ogTitle: '19% lower cost per lead and 40% more qualified leads in about a month',
@@ -682,6 +679,7 @@ export const caseStudies: CaseStudy[] = [
   {
     // His own full-time role, so the company is named. Vincitore can be named (approved 4 Dec).
     slug: 'qemat-digital-function',
+    hidden: true, // off the home page Work cards (29 Dec copy); the page itself still works
     metrics: ['+38% website traffic', '0 → 9,000 followers', 'Team of 4'],
     client: 'Qemat Al Ebdaa Real Estate',
     cardTag: 'Real estate · 2023–2025 · Full-time role',

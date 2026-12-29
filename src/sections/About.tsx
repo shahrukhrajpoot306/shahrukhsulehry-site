@@ -68,7 +68,15 @@ export function Experience() {
             <p className="font-display text-lg font-semibold">
               {r.company} <span className="font-sans text-sm font-normal text-muted">· {r.place}</span>
             </p>
-            <p className="text-ink/80">{r.title}</p>
+            {'steps' in r ? (
+              <div className="text-ink/80">
+                {r.steps.map((x) => (
+                  <p key={x.title}>{x.title} <span className="font-mono text-sm text-muted">· {x.dates}</span></p>
+                ))}
+              </div>
+            ) : (
+              <p className="text-ink/80">{r.title}</p>
+            )}
             <p className="font-mono text-sm text-muted">{r.dates}</p>
             <p className="mt-2 max-w-3xl leading-relaxed text-muted sm:col-span-3">{filled(r.highlight)}</p>
           </li>
